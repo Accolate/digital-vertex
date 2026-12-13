@@ -1,14 +1,45 @@
-<!DOCTYPE html>
-<html lang="en" class="dark">
+<html lang="en">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Digital Vertex — Ctifree FX-991ES Plus 2nd Edition &amp; Tutoring</title>
+  <title>Digital Vertex | Scientific Calculators &amp; Tutoring South Africa</title>
+  <meta name="description" content="Digital Vertex offers Ctifree FX-991ES Plus 2nd Edition scientific calculators in four stylish colourways, alongside 1-on-1 Mathematics COHF05D tutoring, Grade 10–12 Business Studies support, and Computer Practical Assignment Task (PAT) guidance across South Africa." />
+  <meta name="keywords" content="Digital Vertex, Digital Vertex South Africa, Ctifree FX-991ES Plus, scientific calculator, Mathematics COHF05D tutoring, Business Studies tutoring Grade 10 11 12, Computer PAT assignment" />
+  <meta name="author" content="Digital Vertex" />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://digitalvertex.co.za/" />
 
-  <!-- Google Fonts: Inter & JetBrains Mono -->
+  <!-- Open Graph & Social Search Preview -->
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Digital Vertex" />
+  <meta property="og:title" content="Digital Vertex — Scientific Calculators &amp; 1-on-1 Tutoring" />
+  <meta property="og:description" content="Shop Ctifree FX-991ES Plus 2nd Edition calculators and book 1-on-1 Mathematics COHF05D, Grade 10–12 Business Studies, and Computer PAT tutoring with Digital Vertex." />
+  <meta property="og:url" content="https://digitalvertex.co.za/" />
+
+  <!-- Structured Data (JSON-LD) for Google Search Brand Recognition -->
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": ["Store", "EducationalOrganization"],
+      "name": "Digital Vertex",
+      "alternateName": "Digital Vertex South Africa",
+      "url": "https://digitalvertex.co.za/",
+      "description": "Digital Vertex supplies Ctifree FX-991ES Plus 2nd Edition scientific calculators and provides 1-on-1 Mathematics COHF05D tutoring, Grade 10–12 Business Studies tutoring, and Computer Practical Assignment Task (PAT) support in South Africa.",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Pretoria",
+        "addressRegion": "Gauteng",
+        "addressCountry": "ZA"
+      },
+      "areaServed": "ZA",
+      "telephone": "+27662646990"
+    }
+  </script>
+
+  <!-- Google Fonts: Plus Jakarta Sans, Inter & JetBrains Mono -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
 
   <!-- Tailwind CSS -->
   <script src="https://cdn.tailwindcss.com"></script>
@@ -18,23 +49,29 @@
 
   <script>
     tailwind.config = {
-      darkMode: 'class',
       theme: {
         extend: {
           fontFamily: {
             sans: ['Inter', 'sans-serif'],
+            display: ['Plus Jakarta Sans', 'Inter', 'sans-serif'],
             mono: ['JetBrains Mono', 'monospace'],
           },
           colors: {
             dv: {
-              bg: '#0E141C',
-              surface: '#17202B',
-              surfaceHover: '#1D2836',
-              border: '#24303F',
-              blue: '#4DA3FF',
-              blueHover: '#3B8CE8',
-              muted: '#94A3B8',
-              dim: '#64748B',
+              bg: '#F7F5F0',          // Warm stone / architectural paper background
+              surface: '#FFFFFF',     // Crisp card surface
+              surfaceHover: '#FBF9F5',
+              subtle: '#EFECE6',      // Warm sand secondary surface
+              border: '#E2DDD5',      // Soft stone border
+              borderStrong: '#CBC4B8',
+              ink: '#18181B',         // Rich charcoal primary text
+              muted: '#57534E',       // Warm stone secondary text
+              dim: '#78716C',
+              accent: '#B45309',      // Warm burnt amber / terracotta CTA
+              accentHover: '#92400E',
+              accentSoft: '#FEF3C7',
+              forest: '#155E4B',      // Deep academic emerald for student specials
+              forestSoft: '#ECFDF5',
             }
           }
         }
@@ -44,18 +81,20 @@
 
   <style>
     body {
-      background-color: #0E141C;
-      color: #F1F5F9;
+      background-color: #F7F5F0;
+      color: #18181B;
       font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
       -webkit-font-smoothing: antialiased;
     }
 
-    /* Subtle grid lines matching the precision calculator brand */
+    h1, h2, h3 {
+      font-family: 'Plus Jakarta Sans', 'Inter', sans-serif;
+    }
+
+    /* Subtle architectural dot/graph paper texture */
     .dv-grid-bg {
-      background-image:
-        linear-gradient(to right, rgba(36, 48, 63, 0.28) 1px, transparent 1px),
-        linear-gradient(to bottom, rgba(36, 48, 63, 0.28) 1px, transparent 1px);
-      background-size: 40px 40px;
+      background-image: radial-gradient(rgba(120, 113, 108, 0.16) 1px, transparent 1px);
+      background-size: 24px 24px;
     }
 
     /* Smooth transitions */
@@ -80,54 +119,54 @@
       height: 8px;
     }
     ::-webkit-scrollbar-track {
-      background: #0E141C;
+      background: #F7F5F0;
     }
     ::-webkit-scrollbar-thumb {
-      background: #24303F;
+      background: #D6D1C7;
       border-radius: 4px;
     }
     ::-webkit-scrollbar-thumb:hover {
-      background: #334358;
+      background: #B8B1A4;
     }
   </style>
 </head>
-<body class="min-h-screen flex flex-col justify-between selection:bg-[#4DA3FF] selection:text-[#0E141C]">
+<body class="min-h-screen flex flex-col justify-between selection:bg-[#B45309] selection:text-white">
 
   <!-- Top Navigation Bar -->
-  <header class="sticky top-0 z-40 bg-[#0E141C]/95 backdrop-blur-md border-b border-[#24303F]">
+  <header class="sticky top-0 z-40 bg-[#F7F5F0]/95 backdrop-blur-md border-b border-[#E2DDD5]">
     <div class="max-w-5xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between">
       <!-- Brand Logo -->
       <button onclick="navigateTo('shop')" class="flex items-center gap-3 text-left group focus:outline-none">
-        <div class="w-8 h-8 rounded bg-[#4DA3FF] flex items-center justify-center text-[#0B1219] font-mono font-bold text-xs tracking-tighter shadow-sm group-hover:bg-[#3B8CE8] transition-colors">
+        <div class="w-8 h-8 rounded-md bg-[#18181B] flex items-center justify-center text-[#F7F5F0] font-mono font-bold text-xs tracking-tighter shadow-sm group-hover:bg-[#B45309] transition-colors">
           DV
         </div>
-        <span class="font-mono font-semibold text-xs sm:text-sm tracking-[0.18em] text-white uppercase">
+        <span class="font-mono font-semibold text-xs sm:text-sm tracking-[0.18em] text-[#18181B] uppercase">
           DIGITAL VERTEX
         </span>
       </button>
 
       <!-- Navigation Links -->
-      <nav class="flex items-center gap-1 sm:gap-3">
+      <nav class="flex items-center gap-1 sm:gap-2">
         <button id="nav-shop" onclick="navigateTo('shop')"
-          class="px-3 py-1.5 rounded text-xs sm:text-sm font-medium transition-colors text-white bg-[#17202B]">
+          class="px-3 py-1.5 rounded-md text-xs sm:text-sm font-medium transition-colors text-[#18181B] bg-[#EFECE6]">
           Shop
         </button>
         <button id="nav-tutoring" onclick="navigateTo('tutoring')"
-          class="px-3 py-1.5 rounded text-xs sm:text-sm font-medium transition-colors text-[#94A3B8] hover:text-white">
+          class="px-3 py-1.5 rounded-md text-xs sm:text-sm font-medium transition-colors text-[#57534E] hover:text-[#18181B]">
           Tutoring &amp; PAT
         </button>
         <button id="nav-delivery" onclick="navigateTo('delivery')"
-          class="px-3 py-1.5 rounded text-xs sm:text-sm font-medium transition-colors text-[#94A3B8] hover:text-white">
+          class="px-3 py-1.5 rounded-md text-xs sm:text-sm font-medium transition-colors text-[#57534E] hover:text-[#18181B]">
           Delivery
         </button>
         <button id="nav-contact" onclick="navigateTo('contact')"
-          class="px-3 py-1.5 rounded text-xs sm:text-sm font-medium transition-colors text-[#94A3B8] hover:text-white">
+          class="px-3 py-1.5 rounded-md text-xs sm:text-sm font-medium transition-colors text-[#57534E] hover:text-[#18181B]">
           Contact
         </button>
         <button id="nav-cart" onclick="navigateTo('cart')"
-          class="ml-1 px-3 py-1.5 rounded border border-[#24303F] bg-[#17202B] hover:border-[#4DA3FF]/60 text-xs sm:text-sm font-medium text-white flex items-center gap-2 transition-colors">
+          class="ml-1 px-3 py-1.5 rounded-md border border-[#CBC4B8] bg-white hover:border-[#18181B] text-xs sm:text-sm font-semibold text-[#18181B] flex items-center gap-2 transition-colors shadow-2xs">
           <span>Cart</span>
-          <span id="header-cart-badge" class="hidden font-mono text-[11px] font-bold bg-[#4DA3FF] text-[#0B1219] px-1.5 py-0.2 rounded">0</span>
+          <span id="header-cart-badge" class="hidden font-mono text-[11px] font-bold bg-[#B45309] text-white px-1.5 py-0.2 rounded">0</span>
         </button>
       </nav>
     </div>
@@ -141,24 +180,24 @@
   </main>
 
   <!-- Minimalist Footer -->
-  <footer class="border-t border-[#24303F] bg-[#0B1017]">
-    <div class="max-w-5xl mx-auto px-4 sm:px-6 py-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-[#64748B]">
-      <div class="font-mono tracking-[0.14em] uppercase">
+  <footer class="border-t border-[#E2DDD5] bg-[#EFECE6]">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 py-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-[#78716C]">
+      <div class="font-mono tracking-[0.14em] uppercase text-[#57534E]">
         DIGITAL VERTEX · PRETORIA, SOUTH AFRICA
       </div>
-      <div class="flex items-center gap-5">
-        <button onclick="navigateTo('shop')" class="hover:text-white transition-colors">Calculators</button>
-        <button onclick="navigateTo('tutoring')" class="hover:text-white transition-colors">Tutoring &amp; PAT</button>
-        <button onclick="navigateTo('delivery')" class="hover:text-white transition-colors">Delivery</button>
-        <button onclick="navigateTo('contact')" class="hover:text-white transition-colors">Contact</button>
+      <div class="flex items-center gap-5 font-medium">
+        <button onclick="navigateTo('shop')" class="hover:text-[#18181B] transition-colors">Calculators</button>
+        <button onclick="navigateTo('tutoring')" class="hover:text-[#18181B] transition-colors">Tutoring &amp; PAT</button>
+        <button onclick="navigateTo('delivery')" class="hover:text-[#18181B] transition-colors">Delivery</button>
+        <button onclick="navigateTo('contact')" class="hover:text-[#18181B] transition-colors">Contact</button>
       </div>
     </div>
   </footer>
 
   <!-- Toast Notification -->
   <div id="toast" class="fixed bottom-5 right-5 z-50 hidden transform transition-all duration-200">
-    <div class="bg-[#17202B] border border-[#4DA3FF]/50 text-white px-4 py-3 rounded-lg shadow-xl flex items-center gap-3 text-xs sm:text-sm">
-      <span class="w-2 h-2 rounded-full bg-[#4DA3FF]"></span>
+    <div class="bg-[#18181B] text-[#F7F5F0] px-4 py-3 rounded-lg shadow-xl flex items-center gap-3 text-xs sm:text-sm">
+      <span class="w-2 h-2 rounded-full bg-[#F59E0B]"></span>
       <span id="toast-message">Added to cart</span>
     </div>
   </div>
@@ -455,9 +494,9 @@
         if (!el) return;
         const isActive = appState.view === id || (id === 'shop' && appState.view === 'product');
         if (isActive) {
-          el.className = 'px-3 py-1.5 rounded text-xs sm:text-sm font-medium transition-colors text-white bg-[#17202B]';
+          el.className = 'px-3 py-1.5 rounded-md text-xs sm:text-sm font-semibold transition-colors text-[#18181B] bg-[#EFECE6]';
         } else {
-          el.className = 'px-3 py-1.5 rounded text-xs sm:text-sm font-medium transition-colors text-[#94A3B8] hover:text-white';
+          el.className = 'px-3 py-1.5 rounded-md text-xs sm:text-sm font-medium transition-colors text-[#57534E] hover:text-[#18181B]';
         }
       });
     }
@@ -469,7 +508,7 @@
       const prod = PRODUCTS[colourId] || PRODUCTS['pink'];
       const imgs = REAL_IMAGES[colourId] || [];
       const src = imgs[imageIdx] || imgs[0] || '';
-      const fallbackUrl = `https://placehold.co/600x600/ffffff/0E141C?text=${encodeURIComponent(prod.name + ' FX-991ES Plus')}`;
+      const fallbackUrl = `https://placehold.co/600x600/ffffff/18181B?text=${encodeURIComponent(prod.name + ' FX-991ES Plus')}`;
       const imgClass = mode === 'detail'
         ? 'max-h-[340px] sm:max-h-[400px] w-auto object-contain rounded'
         : 'max-h-full max-w-full w-auto object-contain';
@@ -494,40 +533,40 @@
             const selectedOpt = appState.serviceSelections[svc.id] || svc.options[0];
             const isMath = svc.id === 'math-cohf05d';
             return `
-              <div class="bg-[#17202B] border ${isMath ? 'border-[#4DA3FF]/50' : 'border-[#24303F]'} rounded-lg p-5 flex flex-col justify-between gap-5">
+              <div class="bg-white border ${isMath ? 'border-[#155E4B]/50 ring-1 ring-[#155E4B]/15' : 'border-[#E2DDD5]'} rounded-xl p-5 shadow-xs flex flex-col justify-between gap-5">
                 <div class="space-y-3">
                   <div class="flex items-center justify-between gap-2">
-                    <span class="font-mono text-[10px] tracking-[0.14em] text-[#4DA3FF] uppercase">${svc.badge}</span>
-                    ${isMath ? `<span class="font-mono text-[10px] font-bold bg-emerald-500/15 text-emerald-300 border border-emerald-500/30 px-2 py-0.5 rounded">UNLOCKS R250 CALC</span>` : ''}
+                    <span class="font-mono text-[10px] tracking-[0.14em] text-[#B45309] font-semibold uppercase">${svc.badge}</span>
+                    ${isMath ? `<span class="font-mono text-[10px] font-bold bg-[#ECFDF5] text-[#155E4B] border border-[#155E4B]/25 px-2 py-0.5 rounded">UNLOCKS R250 CALC</span>` : ''}
                   </div>
-                  <h3 class="text-base font-bold text-white leading-snug">${svc.name}</h3>
+                  <h3 class="text-base font-bold text-[#18181B] leading-snug">${svc.name}</h3>
                   <div class="flex items-baseline gap-1.5">
-                    <span class="font-mono text-2xl font-bold text-white tabular-nums">${formatZAR(svc.price)}</span>
-                    <span class="font-mono text-xs text-[#64748B]">${svc.billingSuffix}</span>
+                    <span class="font-mono text-2xl font-bold text-[#18181B] tabular-nums">${formatZAR(svc.price)}</span>
+                    <span class="font-mono text-xs text-[#78716C]">${svc.billingSuffix}</span>
                   </div>
-                  <p class="text-xs text-[#94A3B8] leading-relaxed">${svc.description}</p>
+                  <p class="text-xs text-[#57534E] leading-relaxed">${svc.description}</p>
                   <ul class="space-y-1.5 pt-1">
                     ${svc.highlights.map(h => `
-                      <li class="flex items-start gap-2 text-xs text-slate-300">
-                        <span class="text-[#4DA3FF] font-mono mt-0.5">✓</span>
+                      <li class="flex items-start gap-2 text-xs text-[#44403C]">
+                        <span class="text-[#155E4B] font-mono font-bold mt-0.5">✓</span>
                         <span>${h}</span>
                       </li>
                     `).join('')}
                   </ul>
                 </div>
 
-                <div class="space-y-3 pt-3 border-t border-[#24303F]">
+                <div class="space-y-3 pt-3 border-t border-[#EFECE6]">
                   <div>
-                    <label class="block font-mono text-[10px] tracking-[0.14em] text-[#64748B] uppercase mb-1.5">${svc.optionLabel}</label>
+                    <label class="block font-mono text-[10px] tracking-[0.14em] text-[#78716C] uppercase mb-1.5">${svc.optionLabel}</label>
                     <select onchange="updateServiceSelection('${svc.id}', this.value)"
-                      class="w-full bg-[#101720] border border-[#24303F] focus:border-[#4DA3FF] rounded-lg px-3 py-2 text-xs text-white focus:outline-none">
+                      class="w-full bg-[#FBF9F5] border border-[#CBC4B8] focus:border-[#B45309] rounded-lg px-3 py-2 text-xs text-[#18181B] font-medium focus:outline-none">
                       ${svc.options.map(opt => `
                         <option value="${opt}" ${opt === selectedOpt ? 'selected' : ''}>${opt}</option>
                       `).join('')}
                     </select>
                   </div>
                   <button onclick="handleAddServiceToCart('${svc.id}')"
-                    class="w-full bg-[#4DA3FF] hover:bg-[#3B8CE8] text-[#0B1219] font-semibold text-xs py-2.5 px-4 rounded-lg transition-colors">
+                    class="w-full ${isMath ? 'bg-[#18181B] hover:bg-[#B45309]' : 'bg-[#B45309] hover:bg-[#92400E]'} text-white font-semibold text-xs py-2.5 px-4 rounded-lg transition-colors shadow-2xs">
                     Add to cart · ${formatZAR(svc.price)}
                   </button>
                 </div>
@@ -547,25 +586,25 @@
 
       const cardsHtml = PRODUCT_LIST.map(prod => `
         <div onclick="navigateTo('product', '${prod.id}')"
-          class="group bg-[#17202B] hover:bg-[#1D2836] border border-[#24303F] hover:border-[#334358] rounded-lg overflow-hidden cursor-pointer transition-all flex flex-col">
-          <div class="relative bg-white h-64 sm:h-72 p-4 flex items-center justify-center overflow-hidden">
-            <span class="absolute top-3 left-3 w-3 h-3 rounded-full border border-black/15 shadow-sm z-10" style="background-color: ${prod.swatch};"></span>
-            ${hasBundleDiscount ? `<span class="absolute top-3 right-3 bg-emerald-500 text-[#07150E] font-mono font-bold text-[10px] px-2 py-0.5 rounded shadow z-10">~30% OFF · R250</span>` : ''}
+          class="group bg-white hover:bg-[#FBF9F5] border border-[#E2DDD5] hover:border-[#B45309]/60 rounded-xl overflow-hidden cursor-pointer transition-all shadow-2xs hover:shadow-md flex flex-col">
+          <div class="relative bg-white h-64 sm:h-72 p-4 flex items-center justify-center overflow-hidden border-b border-[#EFECE6]">
+            <span class="absolute top-3 left-3 w-3.5 h-3.5 rounded-full border border-black/20 shadow-2xs z-10" style="background-color: ${prod.swatch};"></span>
+            ${hasBundleDiscount ? `<span class="absolute top-3 right-3 bg-[#155E4B] text-white font-mono font-bold text-[10px] px-2 py-0.5 rounded shadow-xs z-10">~30% OFF · R250</span>` : ''}
             <div class="w-full h-full transform group-hover:scale-[1.03] transition-transform duration-300 flex items-center justify-center">
               ${renderCalculatorArtwork(prod.id, 0, 'card')}
             </div>
           </div>
-          <div class="p-4 flex items-end justify-between gap-2 bg-[#17202B] group-hover:bg-[#1D2836] transition-colors">
+          <div class="p-4 flex items-end justify-between gap-2">
             <div>
-              <div class="text-sm font-bold text-white group-hover:text-[#4DA3FF] transition-colors">${prod.name}</div>
-              <div class="font-mono text-[10px] tracking-[0.14em] text-[#64748B] uppercase mt-1">
+              <div class="text-sm font-bold text-[#18181B] group-hover:text-[#B45309] transition-colors">${prod.name}</div>
+              <div class="font-mono text-[10px] tracking-[0.14em] text-[#78716C] uppercase mt-1">
                 FX-991ES PLUS · 2ND ED
               </div>
             </div>
             <div class="flex items-center gap-1.5">
-              ${hasBundleDiscount ? `<span class="font-mono text-[11px] text-[#64748B] line-through tabular-nums">${formatZAR(UNIT_PRICE)}</span>` : ''}
-              <span class="font-mono text-xs font-semibold ${hasBundleDiscount ? 'text-emerald-400' : 'text-white'} tabular-nums">${formatZAR(activeCalcPrice)}</span>
-              <span class="text-[#64748B] group-hover:text-[#4DA3FF] group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-all text-xs">↗</span>
+              ${hasBundleDiscount ? `<span class="font-mono text-[11px] text-[#78716C] line-through tabular-nums">${formatZAR(UNIT_PRICE)}</span>` : ''}
+              <span class="font-mono text-xs font-bold ${hasBundleDiscount ? 'text-[#155E4B]' : 'text-[#18181B]'} tabular-nums">${formatZAR(activeCalcPrice)}</span>
+              <span class="text-[#78716C] group-hover:text-[#B45309] group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-all text-xs">↗</span>
             </div>
           </div>
         </div>
@@ -574,19 +613,19 @@
       return `
         <div class="view-animate space-y-10">
           <!-- Mathematics Tutoring Bundle Special Banner -->
-          <div class="bg-gradient-to-r from-[#17202B] via-[#182738] to-[#17202B] border border-[#4DA3FF]/40 rounded-lg p-4 sm:p-5 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+          <div class="bg-[#ECFDF5] border border-[#155E4B]/25 rounded-xl p-4 sm:p-5 flex flex-col sm:flex-row sm:items-center justify-between gap-4 shadow-2xs">
             <div class="space-y-1">
-              <div class="inline-flex items-center gap-2 font-mono text-[10px] tracking-[0.16em] text-emerald-400 uppercase">
-                <span class="w-2 h-2 rounded-full bg-emerald-400"></span>
+              <div class="inline-flex items-center gap-2 font-mono text-[10px] tracking-[0.16em] text-[#155E4B] font-bold uppercase">
+                <span class="w-2 h-2 rounded-full bg-[#155E4B]"></span>
                 <span>MATHEMATICS STUDENT SPECIAL · ~30% OFF CALCULATOR</span>
               </div>
-              <p class="text-xs sm:text-sm text-white font-semibold">
-                Join <span class="text-[#4DA3FF]">1-on-1 Mathematics COHF05D Tutoring</span> &amp; get the Ctifree FX-991ES Plus 2nd Edition for <span class="font-mono text-emerald-400 font-bold">R250.00</span> <span class="text-[#94A3B8] font-normal">(save R100 off R350)</span>.
+              <p class="text-xs sm:text-sm text-[#18181B] font-semibold">
+                Join <span class="text-[#155E4B] underline decoration-[#155E4B]/40">1-on-1 Mathematics COHF05D Tutoring</span> &amp; get the Ctifree FX-991ES Plus 2nd Edition for <span class="font-mono text-[#155E4B] font-bold">R250.00</span> <span class="text-[#57534E] font-normal">(save R100 off R350)</span>.
               </p>
             </div>
             ${hasBundleDiscount
-              ? `<span class="inline-flex items-center gap-1.5 bg-emerald-500/15 border border-emerald-500/40 text-emerald-300 font-mono text-[11px] font-semibold px-3.5 py-2 rounded-lg flex-shrink-0">✓ R250 Maths Special Active</span>`
-              : `<button onclick="navigateTo('tutoring')" class="bg-[#4DA3FF] hover:bg-[#3B8CE8] text-[#0B1219] font-semibold text-xs px-4 py-2.5 rounded-lg flex-shrink-0 transition-colors">
+              ? `<span class="inline-flex items-center gap-1.5 bg-[#155E4B] text-white font-mono text-[11px] font-semibold px-3.5 py-2 rounded-lg flex-shrink-0">✓ R250 Maths Special Active</span>`
+              : `<button onclick="navigateTo('tutoring')" class="bg-[#155E4B] hover:bg-[#114B3C] text-white font-semibold text-xs px-4 py-2.5 rounded-lg flex-shrink-0 transition-colors shadow-2xs">
                    Join Maths Tutoring to Unlock →
                  </button>`
             }
@@ -594,23 +633,23 @@
 
           <div class="flex flex-col md:flex-row md:items-end justify-between gap-6">
             <div class="space-y-2.5 max-w-2xl">
-              <div class="font-mono text-[11px] tracking-[0.16em] text-[#64748B] uppercase">
+              <div class="font-mono text-[11px] tracking-[0.16em] text-[#B45309] font-semibold uppercase">
                 DIGITAL VERTEX · SHOP
               </div>
-              <h1 class="text-3xl sm:text-4xl font-bold text-white tracking-tight">
+              <h1 class="text-3xl sm:text-4xl font-extrabold text-[#18181B] tracking-tight">
                 Ctifree FX-991ES Plus 2nd Edition
               </h1>
-              <p class="text-sm text-[#94A3B8] leading-relaxed">
+              <p class="text-sm text-[#57534E] leading-relaxed">
                 Four colourways, identical specification. 417 functions, Natural-V.P.A.M. display, Twin Power solar and battery.
               </p>
             </div>
-            <div class="bg-[#17202B] border border-[#24303F] rounded-lg px-5 py-3.5 flex-shrink-0 self-start md:self-end">
-              <div class="font-mono text-[10px] tracking-[0.16em] text-[#64748B] uppercase">
+            <div class="bg-white border border-[#E2DDD5] rounded-xl px-5 py-3.5 flex-shrink-0 self-start md:self-end shadow-2xs">
+              <div class="font-mono text-[10px] tracking-[0.16em] text-[#78716C] uppercase">
                 ${hasBundleDiscount ? 'TUTORING STUDENT PRICE (~30% OFF)' : 'STANDARD PRICE'}
               </div>
               <div class="flex items-baseline gap-2 mt-0.5">
-                <span class="font-mono text-xl font-bold ${hasBundleDiscount ? 'text-emerald-400' : 'text-white'} tabular-nums">${formatZAR(activeCalcPrice)}</span>
-                ${hasBundleDiscount ? `<span class="font-mono text-xs text-[#64748B] line-through tabular-nums">${formatZAR(UNIT_PRICE)}</span>` : ''}
+                <span class="font-mono text-xl font-bold ${hasBundleDiscount ? 'text-[#155E4B]' : 'text-[#18181B]'} tabular-nums">${formatZAR(activeCalcPrice)}</span>
+                ${hasBundleDiscount ? `<span class="font-mono text-xs text-[#78716C] line-through tabular-nums">${formatZAR(UNIT_PRICE)}</span>` : ''}
               </div>
             </div>
           </div>
@@ -621,17 +660,17 @@
           </div>
 
           <!-- Tutoring & Academic Services Section on Shop -->
-          <div class="pt-6 border-t border-[#24303F] space-y-6">
+          <div class="pt-8 border-t border-[#E2DDD5] space-y-6">
             <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4">
               <div class="space-y-1.5">
-                <div class="font-mono text-[11px] tracking-[0.16em] text-[#64748B] uppercase">
+                <div class="font-mono text-[11px] tracking-[0.16em] text-[#B45309] font-semibold uppercase">
                   ACADEMIC COACHING · MONTHLY &amp; PHASE SUPPORT
                 </div>
-                <h2 class="text-xl sm:text-2xl font-bold text-white tracking-tight">
+                <h2 class="text-xl sm:text-2xl font-bold text-[#18181B] tracking-tight">
                   1-on-1 Tutoring &amp; Practical Assignment Tasks
                 </h2>
               </div>
-              <button onclick="navigateTo('tutoring')" class="text-xs font-semibold text-[#4DA3FF] hover:text-white transition-colors self-start sm:self-end">
+              <button onclick="navigateTo('tutoring')" class="text-xs font-semibold text-[#B45309] hover:text-[#92400E] transition-colors self-start sm:self-end">
                 View full tutoring details →
               </button>
             </div>
@@ -657,12 +696,12 @@
         const isSelected = c.id === prod.id;
         return `
           <button onclick="switchDetailColour('${c.id}')"
-            class="flex items-center gap-2 px-3 py-1.5 rounded-lg text-xs font-medium border transition-all ${
+            class="flex items-center gap-2 px-3 py-1.5 rounded-lg text-xs font-semibold border transition-all ${
               isSelected
-                ? 'bg-[#17202B] border-[#4DA3FF] text-white shadow-sm'
-                : 'bg-[#101720] border-[#24303F] text-[#94A3B8] hover:text-white hover:border-[#334358]'
+                ? 'bg-[#18181B] border-[#18181B] text-white shadow-2xs'
+                : 'bg-white border-[#CBC4B8] text-[#57534E] hover:text-[#18181B] hover:border-[#18181B]'
             }">
-            <span class="w-2.5 h-2.5 rounded-full border border-white/20" style="background-color: ${c.swatch};"></span>
+            <span class="w-2.5 h-2.5 rounded-full border border-black/20" style="background-color: ${c.swatch};"></span>
             <span>${c.name}</span>
           </button>
         `;
@@ -670,15 +709,15 @@
 
       const otherColoursHtml = PRODUCT_LIST.filter(c => c.id !== prod.id).map(c => `
         <div onclick="navigateTo('product', '${c.id}')"
-          class="group bg-[#17202B] hover:bg-[#1D2836] border border-[#24303F] rounded-lg p-3.5 flex items-center justify-between cursor-pointer transition-colors">
+          class="group bg-white hover:bg-[#FBF9F5] border border-[#E2DDD5] hover:border-[#B45309]/60 rounded-xl p-3.5 flex items-center justify-between cursor-pointer transition-colors shadow-2xs">
           <div class="flex items-center gap-3">
-            <span class="w-3 h-3 rounded-full border border-white/20" style="background-color: ${c.swatch};"></span>
+            <span class="w-3 h-3 rounded-full border border-black/20" style="background-color: ${c.swatch};"></span>
             <div>
-              <div class="text-xs font-bold text-white group-hover:text-[#4DA3FF] transition-colors">${c.name}</div>
-              <div class="font-mono text-[10px] text-[#64748B]">FX-991ES PLUS</div>
+              <div class="text-xs font-bold text-[#18181B] group-hover:text-[#B45309] transition-colors">${c.name}</div>
+              <div class="font-mono text-[10px] text-[#78716C]">FX-991ES PLUS</div>
             </div>
           </div>
-          <div class="font-mono text-xs font-semibold ${hasBundleDiscount ? 'text-emerald-400' : 'text-white'} tabular-nums">${formatZAR(activeCalcPrice)}</div>
+          <div class="font-mono text-xs font-bold ${hasBundleDiscount ? 'text-[#155E4B]' : 'text-[#18181B]'} tabular-nums">${formatZAR(activeCalcPrice)}</div>
         </div>
       `).join('');
 
@@ -693,7 +732,7 @@
       return `
         <div class="view-animate space-y-10">
           <div>
-            <button onclick="navigateTo('shop')" class="inline-flex items-center gap-2 text-xs font-medium text-[#94A3B8] hover:text-white transition-colors">
+            <button onclick="navigateTo('shop')" class="inline-flex items-center gap-2 text-xs font-semibold text-[#57534E] hover:text-[#18181B] transition-colors">
               <span>←</span>
               <span>Back to all colourways</span>
             </button>
@@ -701,53 +740,53 @@
 
           <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
             <!-- Left Gallery -->
-            <div class="lg:col-span-6 bg-white rounded-lg p-6 sm:p-10 flex items-center justify-center min-h-[340px] sm:min-h-[440px] relative">
-              <span class="absolute top-4 left-4 inline-flex items-center gap-2 bg-[#0E141C]/90 text-white font-mono text-[10px] px-2.5 py-1 rounded">
+            <div class="lg:col-span-6 bg-white border border-[#E2DDD5] rounded-xl p-6 sm:p-10 flex items-center justify-center min-h-[340px] sm:min-h-[440px] relative shadow-2xs">
+              <span class="absolute top-4 left-4 inline-flex items-center gap-2 bg-[#18181B] text-white font-mono text-[10px] px-2.5 py-1 rounded">
                 <span class="w-2 h-2 rounded-full" style="background-color: ${prod.swatch};"></span>
                 <span>${prod.name.toUpperCase()}</span>
               </span>
-              ${hasBundleDiscount ? `<span class="absolute top-4 right-4 bg-emerald-500 text-[#07150E] font-mono font-bold text-[10px] px-2.5 py-1 rounded shadow">~30% OFF · R250</span>` : ''}
+              ${hasBundleDiscount ? `<span class="absolute top-4 right-4 bg-[#155E4B] text-white font-mono font-bold text-[10px] px-2.5 py-1 rounded shadow-xs">~30% OFF · R250</span>` : ''}
               ${renderCalculatorArtwork(prod.id, activeIdx, 'detail')}
             </div>
 
             <!-- Right Details & Purchase Controls -->
             <div class="lg:col-span-6 space-y-6">
               <div class="space-y-2">
-                <div class="font-mono text-[11px] tracking-[0.16em] text-[#64748B] uppercase">
+                <div class="font-mono text-[11px] tracking-[0.16em] text-[#B45309] font-semibold uppercase">
                   CTIFREE · SCIENTIFIC CALCULATOR
                 </div>
-                <h1 class="text-2xl sm:text-3xl font-bold text-white tracking-tight">
+                <h1 class="text-2xl sm:text-3xl font-extrabold text-[#18181B] tracking-tight">
                   ${prod.name} — FX-991ES Plus 2nd Edition
                 </h1>
-                <p class="text-sm text-[#94A3B8] leading-relaxed">
+                <p class="text-sm text-[#57534E] leading-relaxed">
                   ${prod.description}
                 </p>
               </div>
 
               <div class="space-y-1">
                 <div class="flex items-baseline gap-2.5">
-                  <div class="font-mono text-2xl font-bold ${hasBundleDiscount ? 'text-emerald-400' : 'text-white'} tabular-nums">${formatZAR(activeCalcPrice)}</div>
-                  ${hasBundleDiscount ? `<div class="font-mono text-sm text-[#64748B] line-through tabular-nums">${formatZAR(UNIT_PRICE)}</div>` : ''}
+                  <div class="font-mono text-2xl font-bold ${hasBundleDiscount ? 'text-[#155E4B]' : 'text-[#18181B]'} tabular-nums">${formatZAR(activeCalcPrice)}</div>
+                  ${hasBundleDiscount ? `<div class="font-mono text-sm text-[#78716C] line-through tabular-nums">${formatZAR(UNIT_PRICE)}</div>` : ''}
                 </div>
-                <div class="font-mono text-[10px] tracking-[0.15em] text-[#64748B] uppercase">
+                <div class="font-mono text-[10px] tracking-[0.15em] text-[#78716C] uppercase">
                   ${hasBundleDiscount ? 'MATHEMATICS COHF05D STUDENT SPECIAL APPLIED (~30% OFF)' : 'INCL. VAT · OR R250 (~30% OFF) WITH MATHEMATICS COHF05D TUTORING'}
                 </div>
               </div>
 
               ${!hasBundleDiscount ? `
-                <div class="bg-[#17202B] border border-[#4DA3FF]/30 rounded-lg p-3.5 flex items-center justify-between gap-3">
-                  <div class="text-xs text-[#94A3B8]">
-                    <span class="text-white font-semibold">Maths Tutoring Special:</span> Join <span class="text-white font-medium">1-on-1 Mathematics COHF05D Tutoring</span> first and get this calculator for <span class="font-mono text-emerald-400 font-bold">R250.00</span> (~30% off).
+                <div class="bg-[#ECFDF5] border border-[#155E4B]/25 rounded-xl p-3.5 flex items-center justify-between gap-3">
+                  <div class="text-xs text-[#44403C]">
+                    <span class="text-[#155E4B] font-bold">Maths Tutoring Special:</span> Join <span class="text-[#18181B] font-semibold">1-on-1 Mathematics COHF05D Tutoring</span> first and get this calculator for <span class="font-mono text-[#155E4B] font-bold">R250.00</span> (~30% off).
                   </div>
-                  <button onclick="navigateTo('tutoring')" class="text-xs font-semibold text-[#4DA3FF] hover:text-white whitespace-nowrap">
+                  <button onclick="navigateTo('tutoring')" class="text-xs font-bold text-[#155E4B] hover:underline whitespace-nowrap">
                     View Tutoring →
                   </button>
                 </div>
               ` : ''}
 
               <!-- Colour Selector -->
-              <div class="space-y-2.5 pt-2 border-t border-[#24303F]">
-                <div class="font-mono text-[10px] tracking-[0.15em] text-[#64748B] uppercase">
+              <div class="space-y-2.5 pt-3 border-t border-[#E2DDD5]">
+                <div class="font-mono text-[10px] tracking-[0.15em] text-[#78716C] uppercase">
                   SELECT COLOURWAY
                 </div>
                 <div class="flex flex-wrap gap-2">
@@ -756,34 +795,34 @@
               </div>
 
               <!-- Quantity & Actions -->
-              <div class="space-y-3 pt-2 border-t border-[#24303F]">
+              <div class="space-y-3 pt-3 border-t border-[#E2DDD5]">
                 <div class="flex items-center justify-between">
-                  <span class="font-mono text-[10px] tracking-[0.15em] text-[#64748B] uppercase">QUANTITY</span>
-                  <div class="inline-flex items-center bg-[#17202B] border border-[#24303F] rounded-lg">
-                    <button onclick="updateDetailQty(-1)" class="px-3.5 py-2 text-sm text-[#94A3B8] hover:text-white font-mono">−</button>
-                    <span class="px-3.5 py-2 text-xs font-mono font-bold text-white tabular-nums">${appState.detailQty}</span>
-                    <button onclick="updateDetailQty(1)" class="px-3.5 py-2 text-sm text-[#94A3B8] hover:text-white font-mono">+</button>
+                  <span class="font-mono text-[10px] tracking-[0.15em] text-[#78716C] uppercase">QUANTITY</span>
+                  <div class="inline-flex items-center bg-white border border-[#CBC4B8] rounded-lg">
+                    <button onclick="updateDetailQty(-1)" class="px-3.5 py-2 text-sm text-[#57534E] hover:text-[#18181B] font-mono font-bold">−</button>
+                    <span class="px-3.5 py-2 text-xs font-mono font-bold text-[#18181B] tabular-nums">${appState.detailQty}</span>
+                    <button onclick="updateDetailQty(1)" class="px-3.5 py-2 text-sm text-[#57534E] hover:text-[#18181B] font-mono font-bold">+</button>
                   </div>
                 </div>
 
                 <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 pt-1">
                   <button onclick="handleDetailAddToCart()"
-                    class="w-full bg-[#17202B] hover:bg-[#1D2836] border border-[#24303F] hover:border-[#4DA3FF] text-white font-semibold text-xs sm:text-sm py-3 px-4 rounded-lg transition-colors">
+                    class="w-full bg-white hover:bg-[#EFECE6] border border-[#18181B] text-[#18181B] font-semibold text-xs sm:text-sm py-3 px-4 rounded-lg transition-colors">
                     Add to cart · ${formatZAR(lineTotal)}
                   </button>
                   <button onclick="handleBuyNow()"
-                    class="w-full bg-[#4DA3FF] hover:bg-[#3B8CE8] text-[#0B1219] font-semibold text-xs sm:text-sm py-3 px-4 rounded-lg transition-colors">
+                    class="w-full bg-[#B45309] hover:bg-[#92400E] text-white font-semibold text-xs sm:text-sm py-3 px-4 rounded-lg transition-colors shadow-2xs">
                     Buy now
                   </button>
                 </div>
               </div>
 
               <!-- Technical Specs Table -->
-              <div class="bg-[#17202B] border border-[#24303F] rounded-lg divide-y divide-[#24303F]">
+              <div class="bg-white border border-[#E2DDD5] rounded-xl divide-y divide-[#EFECE6] shadow-2xs">
                 ${specs.map(([k, v]) => `
                   <div class="px-4 py-2.5 flex items-center justify-between gap-4 text-xs">
-                    <span class="font-mono text-[11px] text-[#64748B]">${k}</span>
-                    <span class="text-slate-200 font-medium text-right">${v}</span>
+                    <span class="font-mono text-[11px] text-[#78716C]">${k}</span>
+                    <span class="text-[#18181B] font-medium text-right">${v}</span>
                   </div>
                 `).join('')}
               </div>
@@ -791,8 +830,8 @@
           </div>
 
           <!-- Other Colourways -->
-          <div class="pt-6 border-t border-[#24303F] space-y-4">
-            <div class="font-mono text-[10px] tracking-[0.16em] text-[#64748B] uppercase">
+          <div class="pt-6 border-t border-[#E2DDD5] space-y-4">
+            <div class="font-mono text-[10px] tracking-[0.16em] text-[#78716C] uppercase">
               OTHER COLOURWAYS
             </div>
             <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
@@ -811,32 +850,32 @@
         <div class="view-animate space-y-8">
           <div class="flex flex-col md:flex-row md:items-end justify-between gap-6">
             <div class="space-y-2.5 max-w-2xl">
-              <div class="font-mono text-[11px] tracking-[0.16em] text-[#64748B] uppercase">
+              <div class="font-mono text-[11px] tracking-[0.16em] text-[#B45309] font-semibold uppercase">
                 DIGITAL VERTEX · TUTORING &amp; PAT
               </div>
-              <h1 class="text-3xl sm:text-4xl font-bold text-white tracking-tight">
+              <h1 class="text-3xl sm:text-4xl font-extrabold text-[#18181B] tracking-tight">
                 1-on-1 Tutoring &amp; Practical Assignment Support
               </h1>
-              <p class="text-sm text-[#94A3B8] leading-relaxed">
+              <p class="text-sm text-[#57534E] leading-relaxed">
                 Personalised academic coaching for COHF05D Mathematics, Grade 10–12 Business Studies, and Computer Practical Assignment Tasks (PAT).
               </p>
             </div>
-            <button onclick="navigateTo('shop')" class="self-start md:self-end bg-[#17202B] hover:bg-[#1D2836] border border-[#24303F] text-xs font-semibold text-white px-4 py-2.5 rounded-lg transition-colors">
+            <button onclick="navigateTo('shop')" class="self-start md:self-end bg-white hover:bg-[#EFECE6] border border-[#CBC4B8] text-xs font-semibold text-[#18181B] px-4 py-2.5 rounded-lg transition-colors">
               ← Browse calculators
             </button>
           </div>
 
           <!-- Tutoring Student Calculator Perk Callout -->
-          <div class="bg-emerald-500/10 border border-emerald-500/30 rounded-lg p-4 sm:p-5 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+          <div class="bg-[#ECFDF5] border border-[#155E4B]/30 rounded-xl p-4 sm:p-5 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
             <div class="space-y-1">
-              <div class="font-mono text-[10px] tracking-[0.16em] text-emerald-400 uppercase font-bold">
+              <div class="font-mono text-[10px] tracking-[0.16em] text-[#155E4B] uppercase font-bold">
                 MATHEMATICS STUDENT PERK · ~30% OFF CALCULATOR
               </div>
-              <p class="text-xs text-slate-200 leading-relaxed">
-                Enrol in <span class="text-white font-semibold">1-on-1 Mathematics COHF05D Tutoring</span> and automatically unlock the <span class="text-white font-semibold">Ctifree FX-991ES Plus 2nd Edition</span> for <span class="font-mono text-emerald-400 font-bold">R250.00</span> instead of R350.00.
+              <p class="text-xs text-[#44403C] leading-relaxed">
+                Enrol in <span class="text-[#18181B] font-bold">1-on-1 Mathematics COHF05D Tutoring</span> and automatically unlock the <span class="text-[#18181B] font-bold">Ctifree FX-991ES Plus 2nd Edition</span> for <span class="font-mono text-[#155E4B] font-bold">R250.00</span> instead of R350.00.
               </p>
             </div>
-            <span class="font-mono text-xs font-bold text-emerald-400 bg-[#101720] border border-emerald-500/30 px-3 py-1.5 rounded-lg self-start sm:self-center whitespace-nowrap">
+            <span class="font-mono text-xs font-bold text-white bg-[#155E4B] px-3 py-1.5 rounded-lg self-start sm:self-center whitespace-nowrap">
               SAVE R100
             </span>
           </div>
@@ -857,20 +896,20 @@
       if (appState.cart.length === 0) {
         return `
           <div class="view-animate max-w-xl mx-auto text-center py-14 space-y-5">
-            <div class="font-mono text-[11px] tracking-[0.16em] text-[#64748B] uppercase">
+            <div class="font-mono text-[11px] tracking-[0.16em] text-[#B45309] font-semibold uppercase">
               DIGITAL VERTEX · CART
             </div>
-            <h1 class="text-2xl sm:text-3xl font-bold text-white">Your cart is empty</h1>
-            <p class="text-sm text-[#94A3B8]">
+            <h1 class="text-2xl sm:text-3xl font-extrabold text-[#18181B]">Your cart is empty</h1>
+            <p class="text-sm text-[#57534E]">
               Choose from four Ctifree FX-991ES Plus 2nd Edition colourways or enrol in 1-on-1 tutoring and PAT support.
             </p>
             <div class="flex flex-wrap items-center justify-center gap-3 pt-2">
               <button onclick="navigateTo('shop')"
-                class="bg-[#4DA3FF] hover:bg-[#3B8CE8] text-[#0B1219] font-semibold text-xs sm:text-sm px-5 py-2.5 rounded-lg transition-colors">
+                class="bg-[#B45309] hover:bg-[#92400E] text-white font-semibold text-xs sm:text-sm px-5 py-2.5 rounded-lg transition-colors">
                 Browse calculators
               </button>
               <button onclick="navigateTo('tutoring')"
-                class="bg-[#17202B] hover:bg-[#1D2836] border border-[#24303F] text-white font-semibold text-xs sm:text-sm px-5 py-2.5 rounded-lg transition-colors">
+                class="bg-white hover:bg-[#EFECE6] border border-[#CBC4B8] text-[#18181B] font-semibold text-xs sm:text-sm px-5 py-2.5 rounded-lg transition-colors">
                 Explore tutoring
               </button>
             </div>
@@ -886,41 +925,41 @@
         const qtyUnitSuffix = info.type === 'service' ? info.unitLabel : '';
 
         return `
-          <div class="bg-[#17202B] border border-[#24303F] rounded-lg p-4 sm:p-5 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+          <div class="bg-white border border-[#E2DDD5] rounded-xl p-4 sm:p-5 flex flex-col sm:flex-row sm:items-center justify-between gap-4 shadow-2xs">
             <div class="flex items-center gap-4">
               ${prod ? `
-                <div class="w-16 h-16 bg-white rounded-lg p-1.5 flex items-center justify-center flex-shrink-0">
+                <div class="w-16 h-16 bg-white border border-[#EFECE6] rounded-lg p-1.5 flex items-center justify-center flex-shrink-0">
                   ${renderCalculatorArtwork(prod.id, 0, 'card')}
                 </div>
               ` : `
-                <div class="w-16 h-16 bg-[#101720] border border-[#24303F] rounded-lg flex items-center justify-center flex-shrink-0 font-mono text-xs font-bold text-[#4DA3FF]">
+                <div class="w-16 h-16 bg-[#FEF3C7] border border-[#B45309]/25 rounded-lg flex items-center justify-center flex-shrink-0 font-mono text-xs font-bold text-[#B45309]">
                   EDU
                 </div>
               `}
               <div class="space-y-1">
-                <div class="text-sm font-bold text-white">${info.name}</div>
-                <div class="font-mono text-[10px] tracking-[0.14em] ${info.discounted ? 'text-emerald-400' : 'text-[#64748B]'} uppercase">
+                <div class="text-sm font-bold text-[#18181B]">${info.name}</div>
+                <div class="font-mono text-[10px] tracking-[0.14em] ${info.discounted ? 'text-[#155E4B] font-semibold' : 'text-[#78716C]'} uppercase">
                   ${info.subtitle}${item.option ? ' · ' + item.option : ''}
                 </div>
                 <div class="flex items-center gap-2 text-xs">
-                  <span class="font-mono font-semibold ${info.discounted ? 'text-emerald-400' : 'text-slate-300'}">${formatZAR(info.price)}</span>
-                  ${info.discounted ? `<span class="font-mono text-[11px] text-[#64748B] line-through">${formatZAR(info.originalPrice)}</span>` : ''}
-                  ${qtyUnitSuffix ? `<span class="text-[#64748B]">${qtyUnitSuffix}</span>` : ''}
+                  <span class="font-mono font-bold ${info.discounted ? 'text-[#155E4B]' : 'text-[#44403C]'}">${formatZAR(info.price)}</span>
+                  ${info.discounted ? `<span class="font-mono text-[11px] text-[#78716C] line-through">${formatZAR(info.originalPrice)}</span>` : ''}
+                  ${qtyUnitSuffix ? `<span class="text-[#78716C]">${qtyUnitSuffix}</span>` : ''}
                 </div>
               </div>
             </div>
 
-            <div class="flex items-center justify-between sm:justify-end gap-4 pt-3 sm:pt-0 border-t sm:border-t-0 border-[#24303F]">
-              <div class="inline-flex items-center bg-[#101720] border border-[#24303F] rounded-lg">
-                <button onclick="changeCartItemQty(${idx}, -1)" class="px-3 py-1.5 text-xs font-mono text-[#94A3B8] hover:text-white">−</button>
-                <span class="px-3 py-1.5 text-xs font-mono font-bold text-white tabular-nums">${item.qty}</span>
-                <button onclick="changeCartItemQty(${idx}, 1)" class="px-3 py-1.5 text-xs font-mono text-[#94A3B8] hover:text-white">+</button>
+            <div class="flex items-center justify-between sm:justify-end gap-4 pt-3 sm:pt-0 border-t sm:border-t-0 border-[#EFECE6]">
+              <div class="inline-flex items-center bg-[#FBF9F5] border border-[#CBC4B8] rounded-lg">
+                <button onclick="changeCartItemQty(${idx}, -1)" class="px-3 py-1.5 text-xs font-mono font-bold text-[#57534E] hover:text-[#18181B]">−</button>
+                <span class="px-3 py-1.5 text-xs font-mono font-bold text-[#18181B] tabular-nums">${item.qty}</span>
+                <button onclick="changeCartItemQty(${idx}, 1)" class="px-3 py-1.5 text-xs font-mono font-bold text-[#57534E] hover:text-[#18181B]">+</button>
               </div>
               <div class="text-right min-w-[84px]">
-                ${info.discounted ? `<div class="font-mono text-[10px] text-[#64748B] line-through tabular-nums">${formatZAR(item.qty * info.originalPrice)}</div>` : ''}
-                <div class="font-mono text-xs sm:text-sm font-bold ${info.discounted ? 'text-emerald-400' : 'text-white'} tabular-nums">${formatZAR(item.qty * info.price)}</div>
+                ${info.discounted ? `<div class="font-mono text-[10px] text-[#78716C] line-through tabular-nums">${formatZAR(item.qty * info.originalPrice)}</div>` : ''}
+                <div class="font-mono text-xs sm:text-sm font-bold ${info.discounted ? 'text-[#155E4B]' : 'text-[#18181B]'} tabular-nums">${formatZAR(item.qty * info.price)}</div>
               </div>
-              <button onclick="removeCartItem(${idx})" class="text-xs text-[#64748B] hover:text-rose-400 transition-colors" title="Remove">
+              <button onclick="removeCartItem(${idx})" class="text-xs text-[#78716C] hover:text-rose-600 transition-colors" title="Remove">
                 ✕
               </button>
             </div>
@@ -932,21 +971,21 @@
         <div class="view-animate space-y-8">
           <div class="flex items-end justify-between gap-4">
             <div>
-              <div class="font-mono text-[11px] tracking-[0.16em] text-[#64748B] uppercase">
+              <div class="font-mono text-[11px] tracking-[0.16em] text-[#B45309] font-semibold uppercase">
                 DIGITAL VERTEX · CART
               </div>
-              <h1 class="text-2xl sm:text-3xl font-bold text-white tracking-tight mt-1">
+              <h1 class="text-2xl sm:text-3xl font-extrabold text-[#18181B] tracking-tight mt-1">
                 Your Cart (${count} ${count === 1 ? 'item' : 'items'})
               </h1>
             </div>
-            <button onclick="navigateTo('shop')" class="text-xs font-medium text-[#4DA3FF] hover:text-white transition-colors">
+            <button onclick="navigateTo('shop')" class="text-xs font-semibold text-[#B45309] hover:text-[#92400E] transition-colors">
               + Continue shopping
             </button>
           </div>
 
           ${hasBundleDiscount ? `
-            <div class="bg-emerald-500/10 border border-emerald-500/30 rounded-lg px-4 py-3 text-xs text-emerald-300 flex items-center gap-2">
-              <span>✓</span>
+            <div class="bg-[#ECFDF5] border border-[#155E4B]/30 rounded-xl px-4 py-3 text-xs text-[#155E4B] flex items-center gap-2 font-medium">
+              <span class="font-bold">✓</span>
               <span><strong>Mathematics COHF05D Student Special applied:</strong> Calculators are discounted to <strong>R250.00</strong> each (~30% off).</span>
             </div>
           ` : ''}
@@ -956,26 +995,26 @@
               ${itemsHtml}
             </div>
 
-            <div class="lg:col-span-4 bg-[#17202B] border border-[#24303F] rounded-lg p-5 space-y-4">
-              <div class="font-mono text-[10px] tracking-[0.16em] text-[#64748B] uppercase">
+            <div class="lg:col-span-4 bg-white border border-[#E2DDD5] rounded-xl p-5 space-y-4 shadow-2xs">
+              <div class="font-mono text-[10px] tracking-[0.16em] text-[#78716C] uppercase">
                 ORDER SUMMARY
               </div>
-              <div class="space-y-2 text-xs border-b border-[#24303F] pb-4">
-                <div class="flex justify-between text-[#94A3B8]">
+              <div class="space-y-2 text-xs border-b border-[#EFECE6] pb-4">
+                <div class="flex justify-between text-[#57534E]">
                   <span>Subtotal</span>
-                  <span class="font-mono text-white font-semibold tabular-nums">${formatZAR(subtotal)}</span>
+                  <span class="font-mono text-[#18181B] font-bold tabular-nums">${formatZAR(subtotal)}</span>
                 </div>
-                <div class="flex justify-between text-[#94A3B8]">
+                <div class="flex justify-between text-[#57534E]">
                   <span>Delivery</span>
-                  <span class="font-mono text-[#64748B]">Confirmed on WhatsApp</span>
+                  <span class="font-mono text-[#78716C]">Confirmed on WhatsApp</span>
                 </div>
               </div>
               <div class="flex items-baseline justify-between">
-                <span class="text-sm font-bold text-white">Total</span>
-                <span class="font-mono text-xl font-bold text-white tabular-nums">${formatZAR(subtotal)}</span>
+                <span class="text-sm font-bold text-[#18181B]">Total</span>
+                <span class="font-mono text-xl font-bold text-[#18181B] tabular-nums">${formatZAR(subtotal)}</span>
               </div>
               <button onclick="navigateTo('checkout')"
-                class="w-full bg-[#4DA3FF] hover:bg-[#3B8CE8] text-[#0B1219] font-semibold text-xs sm:text-sm py-3 px-4 rounded-lg transition-colors">
+                class="w-full bg-[#B45309] hover:bg-[#92400E] text-white font-semibold text-xs sm:text-sm py-3 px-4 rounded-lg transition-colors shadow-2xs">
                 Proceed to checkout
               </button>
             </div>
@@ -996,101 +1035,101 @@
       return `
         <div class="view-animate max-w-3xl mx-auto space-y-8">
           <div>
-            <button onclick="navigateTo('cart')" class="inline-flex items-center gap-2 text-xs font-medium text-[#94A3B8] hover:text-white transition-colors">
+            <button onclick="navigateTo('cart')" class="inline-flex items-center gap-2 text-xs font-semibold text-[#57534E] hover:text-[#18181B] transition-colors">
               <span>←</span>
               <span>Back to cart</span>
             </button>
-            <h1 class="text-2xl sm:text-3xl font-bold text-white tracking-tight mt-3">Checkout</h1>
-            <p class="text-xs sm:text-sm text-[#94A3B8] mt-1">
+            <h1 class="text-2xl sm:text-3xl font-extrabold text-[#18181B] tracking-tight mt-3">Checkout</h1>
+            <p class="text-xs sm:text-sm text-[#57534E] mt-1">
               Enter your details below to place your order and confirm directly with Accolate Phasha on WhatsApp.
             </p>
           </div>
 
           <form onsubmit="submitCheckoutForm(event)" class="grid grid-cols-1 md:grid-cols-12 gap-6 items-start">
-            <div class="md:col-span-7 bg-[#17202B] border border-[#24303F] rounded-lg p-5 sm:p-6 space-y-4">
-              <div class="font-mono text-[10px] tracking-[0.16em] text-[#64748B] uppercase">
+            <div class="md:col-span-7 bg-white border border-[#E2DDD5] rounded-xl p-5 sm:p-6 space-y-4 shadow-2xs">
+              <div class="font-mono text-[10px] tracking-[0.16em] text-[#B45309] font-semibold uppercase">
                 CUSTOMER &amp; DELIVERY DETAILS
               </div>
 
               <div>
-                <label class="block text-xs font-medium text-slate-300 mb-1.5">Full name *</label>
+                <label class="block text-xs font-semibold text-[#18181B] mb-1.5">Full name *</label>
                 <input type="text" name="fullName" required placeholder="e.g. Thabo Mokoena"
-                  class="w-full bg-[#101720] border border-[#24303F] focus:border-[#4DA3FF] rounded-lg px-3.5 py-2.5 text-xs sm:text-sm text-white focus:outline-none" />
+                  class="w-full bg-[#FBF9F5] border border-[#CBC4B8] focus:border-[#B45309] rounded-lg px-3.5 py-2.5 text-xs sm:text-sm text-[#18181B] focus:outline-none" />
               </div>
 
               <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
                 <div>
-                  <label class="block text-xs font-medium text-slate-300 mb-1.5">Email address *</label>
+                  <label class="block text-xs font-semibold text-[#18181B] mb-1.5">Email address *</label>
                   <input type="email" name="email" required placeholder="you@example.com"
-                    class="w-full bg-[#101720] border border-[#24303F] focus:border-[#4DA3FF] rounded-lg px-3.5 py-2.5 text-xs sm:text-sm text-white focus:outline-none" />
+                    class="w-full bg-[#FBF9F5] border border-[#CBC4B8] focus:border-[#B45309] rounded-lg px-3.5 py-2.5 text-xs sm:text-sm text-[#18181B] focus:outline-none" />
                 </div>
                 <div>
-                  <label class="block text-xs font-medium text-slate-300 mb-1.5">Phone / WhatsApp *</label>
+                  <label class="block text-xs font-semibold text-[#18181B] mb-1.5">Phone / WhatsApp *</label>
                   <input type="tel" name="phone" required placeholder="e.g. 072 123 4567"
-                    class="w-full bg-[#101720] border border-[#24303F] focus:border-[#4DA3FF] rounded-lg px-3.5 py-2.5 text-xs sm:text-sm text-white focus:outline-none" />
+                    class="w-full bg-[#FBF9F5] border border-[#CBC4B8] focus:border-[#B45309] rounded-lg px-3.5 py-2.5 text-xs sm:text-sm text-[#18181B] focus:outline-none" />
                 </div>
               </div>
 
               <div>
-                <label class="block text-xs font-medium text-slate-300 mb-1.5">Street address (or "Online Tutoring Only") *</label>
+                <label class="block text-xs font-semibold text-[#18181B] mb-1.5">Street address (or "Online Tutoring Only") *</label>
                 <input type="text" name="address" required placeholder="e.g. 124 Lynnwood Road, Hatfield"
-                  class="w-full bg-[#101720] border border-[#24303F] focus:border-[#4DA3FF] rounded-lg px-3.5 py-2.5 text-xs sm:text-sm text-white focus:outline-none" />
+                  class="w-full bg-[#FBF9F5] border border-[#CBC4B8] focus:border-[#B45309] rounded-lg px-3.5 py-2.5 text-xs sm:text-sm text-[#18181B] focus:outline-none" />
               </div>
 
               <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
                 <div>
-                  <label class="block text-xs font-medium text-slate-300 mb-1.5">City *</label>
+                  <label class="block text-xs font-semibold text-[#18181B] mb-1.5">City *</label>
                   <input type="text" name="city" required placeholder="Pretoria"
-                    class="w-full bg-[#101720] border border-[#24303F] focus:border-[#4DA3FF] rounded-lg px-3.5 py-2.5 text-xs sm:text-sm text-white focus:outline-none" />
+                    class="w-full bg-[#FBF9F5] border border-[#CBC4B8] focus:border-[#B45309] rounded-lg px-3.5 py-2.5 text-xs sm:text-sm text-[#18181B] focus:outline-none" />
                 </div>
                 <div>
-                  <label class="block text-xs font-medium text-slate-300 mb-1.5">Province *</label>
+                  <label class="block text-xs font-semibold text-[#18181B] mb-1.5">Province *</label>
                   <select name="province" required
-                    class="w-full bg-[#101720] border border-[#24303F] focus:border-[#4DA3FF] rounded-lg px-3 py-2.5 text-xs sm:text-sm text-white focus:outline-none">
+                    class="w-full bg-[#FBF9F5] border border-[#CBC4B8] focus:border-[#B45309] rounded-lg px-3 py-2.5 text-xs sm:text-sm text-[#18181B] focus:outline-none">
                     ${PROVINCES.map(p => `<option value="${p}">${p}</option>`).join('')}
                   </select>
                 </div>
                 <div>
-                  <label class="block text-xs font-medium text-slate-300 mb-1.5">Postal code *</label>
+                  <label class="block text-xs font-semibold text-[#18181B] mb-1.5">Postal code *</label>
                   <input type="text" name="postalCode" required placeholder="0083"
-                    class="w-full bg-[#101720] border border-[#24303F] focus:border-[#4DA3FF] rounded-lg px-3.5 py-2.5 text-xs sm:text-sm text-white focus:outline-none" />
+                    class="w-full bg-[#FBF9F5] border border-[#CBC4B8] focus:border-[#B45309] rounded-lg px-3.5 py-2.5 text-xs sm:text-sm text-[#18181B] focus:outline-none" />
                 </div>
               </div>
 
               <div>
-                <label class="block text-xs font-medium text-slate-300 mb-1.5">Order / Tutoring notes (optional)</label>
+                <label class="block text-xs font-semibold text-[#18181B] mb-1.5">Order / Tutoring notes (optional)</label>
                 <textarea name="notes" rows="2" placeholder="Preferred delivery time or tutoring schedule..."
-                  class="w-full bg-[#101720] border border-[#24303F] focus:border-[#4DA3FF] rounded-lg px-3.5 py-2 text-xs sm:text-sm text-white focus:outline-none"></textarea>
+                  class="w-full bg-[#FBF9F5] border border-[#CBC4B8] focus:border-[#B45309] rounded-lg px-3.5 py-2 text-xs sm:text-sm text-[#18181B] focus:outline-none"></textarea>
               </div>
             </div>
 
-            <div class="md:col-span-5 bg-[#17202B] border border-[#24303F] rounded-lg p-5 space-y-4">
-              <div class="font-mono text-[10px] tracking-[0.16em] text-[#64748B] uppercase">
+            <div class="md:col-span-5 bg-white border border-[#E2DDD5] rounded-xl p-5 space-y-4 shadow-2xs">
+              <div class="font-mono text-[10px] tracking-[0.16em] text-[#78716C] uppercase">
                 ORDER ITEMS
               </div>
-              <div class="space-y-2.5 divide-y divide-[#24303F]">
+              <div class="space-y-2.5 divide-y divide-[#EFECE6]">
                 ${appState.cart.map(item => {
                   const info = getCatalogItem(item.id || item.colour);
                   if (!info) return '';
                   return `
                     <div class="pt-2 first:pt-0 flex items-start justify-between gap-3 text-xs">
                       <div>
-                        <div class="text-white font-medium">${info.name} × ${item.qty}</div>
-                        ${item.option ? `<div class="text-[11px] text-[#64748B]">${item.option}</div>` : ''}
+                        <div class="text-[#18181B] font-semibold">${info.name} × ${item.qty}</div>
+                        ${item.option ? `<div class="text-[11px] text-[#78716C]">${item.option}</div>` : ''}
                       </div>
-                      <div class="font-mono text-white font-semibold tabular-nums">${formatZAR(info.price * item.qty)}</div>
+                      <div class="font-mono text-[#18181B] font-bold tabular-nums">${formatZAR(info.price * item.qty)}</div>
                     </div>
                   `;
                 }).join('')}
               </div>
 
-              <div class="pt-3 border-t border-[#24303F] flex items-baseline justify-between">
-                <span class="text-sm font-bold text-white">Total due</span>
-                <span class="font-mono text-xl font-bold text-white tabular-nums">${formatZAR(subtotal)}</span>
+              <div class="pt-3 border-t border-[#E2DDD5] flex items-baseline justify-between">
+                <span class="text-sm font-bold text-[#18181B]">Total due</span>
+                <span class="font-mono text-xl font-bold text-[#18181B] tabular-nums">${formatZAR(subtotal)}</span>
               </div>
 
               <button id="place-order-btn" type="submit"
-                class="w-full bg-[#4DA3FF] hover:bg-[#3B8CE8] text-[#0B1219] font-semibold text-xs sm:text-sm py-3 px-4 rounded-lg transition-colors">
+                class="w-full bg-[#B45309] hover:bg-[#92400E] text-white font-semibold text-xs sm:text-sm py-3 px-4 rounded-lg transition-colors shadow-2xs">
                 Place order
               </button>
             </div>
@@ -1132,36 +1171,36 @@
 
       return `
         <div class="view-animate max-w-2xl mx-auto space-y-6">
-          <div class="bg-[#17202B] border border-[#24303F] rounded-lg p-6 sm:p-8 space-y-6">
+          <div class="bg-white border border-[#E2DDD5] rounded-xl p-6 sm:p-8 space-y-6 shadow-xs">
             <div class="space-y-2">
-              <div class="inline-flex items-center gap-2 font-mono text-[11px] tracking-[0.16em] text-emerald-400 uppercase">
+              <div class="inline-flex items-center gap-2 font-mono text-[11px] tracking-[0.16em] text-[#155E4B] font-bold uppercase">
                 <span>✓ ORDER RECEIVED</span>
                 <span>·</span>
                 <span>REF ${order.ref}</span>
               </div>
-              <h1 class="text-2xl sm:text-3xl font-bold text-white tracking-tight">
+              <h1 class="text-2xl sm:text-3xl font-extrabold text-[#18181B] tracking-tight">
                 Thank you, ${order.fullName}
               </h1>
-              <p class="text-xs sm:text-sm text-[#94A3B8]">
+              <p class="text-xs sm:text-sm text-[#57534E]">
                 Your order summary has been generated below. Complete the final step on WhatsApp to confirm payment and scheduling/delivery.
               </p>
             </div>
 
             <!-- Mandatory WhatsApp Confirmation Prompt -->
-            <div class="bg-emerald-500/10 border border-emerald-500/40 rounded-lg p-5 space-y-3">
-              <div class="font-mono text-[10px] tracking-[0.16em] text-emerald-400 uppercase font-bold">
+            <div class="bg-[#ECFDF5] border border-[#155E4B]/35 rounded-xl p-5 space-y-3">
+              <div class="font-mono text-[10px] tracking-[0.16em] text-[#155E4B] uppercase font-bold">
                 FINAL STEP · CONFIRM VIA WHATSAPP
               </div>
-              <p class="text-sm text-white font-medium leading-relaxed">
+              <p class="text-sm text-[#18181B] font-medium leading-relaxed">
                 Message <span class="font-bold">Accolate Phasha</span> on WhatsApp.
-                <a href="${waUrl}" target="_blank" rel="noopener noreferrer" class="text-emerald-400 underline break-all hover:text-emerald-300">
+                <a href="${waUrl}" target="_blank" rel="noopener noreferrer" class="text-[#155E4B] font-semibold underline break-all hover:text-[#114B3C]">
                   https://wa.me/27662646990
                 </a>
                 to confirm your order
               </p>
               <div class="pt-1">
                 <a href="${waUrl}" target="_blank" rel="noopener noreferrer"
-                  class="inline-flex items-center justify-center gap-2 w-full sm:w-auto bg-emerald-500 hover:bg-emerald-400 text-[#07150E] font-bold text-xs sm:text-sm px-5 py-3 rounded-lg transition-colors shadow">
+                  class="inline-flex items-center justify-center gap-2 w-full sm:w-auto bg-[#155E4B] hover:bg-[#114B3C] text-white font-bold text-xs sm:text-sm px-5 py-3 rounded-lg transition-colors shadow-2xs">
                   <span>Message Accolate Phasha on WhatsApp</span>
                   <span>↗</span>
                 </a>
@@ -1169,37 +1208,37 @@
             </div>
 
             ${order.emailSent ? `
-              <div class="bg-[#101720] border border-emerald-500/30 rounded-lg px-4 py-2.5 text-xs text-emerald-300">
+              <div class="bg-[#FBF9F5] border border-[#155E4B]/30 rounded-lg px-4 py-2.5 text-xs text-[#155E4B]">
                 ✓ A confirmation email was also dispatched to <strong>${order.email}</strong>.
               </div>
             ` : ''}
 
             <!-- Order Summary Breakdown -->
-            <div class="bg-[#101720] border border-[#24303F] rounded-lg p-4 space-y-3">
-              <div class="font-mono text-[10px] tracking-[0.16em] text-[#64748B] uppercase">
+            <div class="bg-[#FBF9F5] border border-[#E2DDD5] rounded-xl p-4 space-y-3">
+              <div class="font-mono text-[10px] tracking-[0.16em] text-[#78716C] uppercase">
                 ORDER DETAILS · ${order.ref}
               </div>
-              <div class="divide-y divide-[#24303F]">
+              <div class="divide-y divide-[#E2DDD5]">
                 ${order.items.map(i => `
                   <div class="py-2 flex items-center justify-between gap-3 text-xs">
                     <div>
-                      <span class="text-white font-medium">${i.name}</span>
-                      ${i.option ? `<span class="text-[#64748B]"> (${i.option})</span>` : ''}
-                      <span class="text-[#94A3B8]"> × ${i.qty}</span>
+                      <span class="text-[#18181B] font-semibold">${i.name}</span>
+                      ${i.option ? `<span class="text-[#78716C]"> (${i.option})</span>` : ''}
+                      <span class="text-[#57534E]"> × ${i.qty}</span>
                     </div>
-                    <span class="font-mono text-white font-semibold tabular-nums">${formatZAR(i.lineTotal)}</span>
+                    <span class="font-mono text-[#18181B] font-bold tabular-nums">${formatZAR(i.lineTotal)}</span>
                   </div>
                 `).join('')}
               </div>
-              <div class="pt-2 border-t border-[#24303F] flex justify-between items-baseline">
-                <span class="text-xs font-bold text-white">Total</span>
-                <span class="font-mono text-lg font-bold text-white tabular-nums">${formatZAR(order.subtotal)}</span>
+              <div class="pt-2 border-t border-[#E2DDD5] flex justify-between items-baseline">
+                <span class="text-xs font-bold text-[#18181B]">Total</span>
+                <span class="font-mono text-lg font-bold text-[#18181B] tabular-nums">${formatZAR(order.subtotal)}</span>
               </div>
             </div>
 
             <div class="pt-2">
               <button onclick="navigateTo('shop')"
-                class="bg-[#101720] hover:bg-[#1D2836] border border-[#24303F] text-xs font-semibold text-white px-4 py-2.5 rounded-lg transition-colors">
+                class="bg-white hover:bg-[#EFECE6] border border-[#CBC4B8] text-xs font-semibold text-[#18181B] px-4 py-2.5 rounded-lg transition-colors">
                 ← Return to shop
               </button>
             </div>
@@ -1215,29 +1254,29 @@
       return `
         <div class="view-animate max-w-3xl mx-auto space-y-8">
           <div class="space-y-2">
-            <div class="font-mono text-[11px] tracking-[0.16em] text-[#64748B] uppercase">
+            <div class="font-mono text-[11px] tracking-[0.16em] text-[#B45309] font-semibold uppercase">
               DIGITAL VERTEX · DELIVERY &amp; SCHEDULING
             </div>
-            <h1 class="text-2xl sm:text-3xl font-bold text-white tracking-tight">
+            <h1 class="text-2xl sm:text-3xl font-extrabold text-[#18181B] tracking-tight">
               Nationwide Courier &amp; Tutoring Onboarding
             </h1>
-            <p class="text-sm text-[#94A3B8] leading-relaxed">
+            <p class="text-sm text-[#57534E] leading-relaxed">
               Fast, trackable delivery across South Africa for calculators, plus immediate WhatsApp scheduling for tutoring and PAT phases.
             </p>
           </div>
 
           <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
-            <div class="bg-[#17202B] border border-[#24303F] rounded-lg p-5 space-y-2">
-              <div class="font-mono text-[10px] tracking-[0.15em] text-[#4DA3FF] uppercase">PRETORIA &amp; GAUTENG</div>
-              <h3 class="text-base font-bold text-white">1 – 2 Business Days</h3>
-              <p class="text-xs text-[#94A3B8] leading-relaxed">
+            <div class="bg-white border border-[#E2DDD5] rounded-xl p-5 space-y-2 shadow-2xs">
+              <div class="font-mono text-[10px] tracking-[0.15em] text-[#B45309] font-semibold uppercase">PRETORIA &amp; GAUTENG</div>
+              <h3 class="text-base font-bold text-[#18181B]">1 – 2 Business Days</h3>
+              <p class="text-xs text-[#57534E] leading-relaxed">
                 Same-day or next-day campus/doorstep drop-off options around Pretoria, Hatfield, and Centurion confirmed via WhatsApp.
               </p>
             </div>
-            <div class="bg-[#17202B] border border-[#24303F] rounded-lg p-5 space-y-2">
-              <div class="font-mono text-[10px] tracking-[0.15em] text-[#4DA3FF] uppercase">NATIONWIDE SOUTH AFRICA</div>
-              <h3 class="text-base font-bold text-white">2 – 4 Business Days</h3>
-              <p class="text-xs text-[#94A3B8] leading-relaxed">
+            <div class="bg-white border border-[#E2DDD5] rounded-xl p-5 space-y-2 shadow-2xs">
+              <div class="font-mono text-[10px] tracking-[0.15em] text-[#B45309] font-semibold uppercase">NATIONWIDE SOUTH AFRICA</div>
+              <h3 class="text-base font-bold text-[#18181B]">2 – 4 Business Days</h3>
+              <p class="text-xs text-[#57534E] leading-relaxed">
                 Door-to-door courier or Pudo locker delivery to all 9 provinces with tracking details sent straight to your WhatsApp.
               </p>
             </div>
@@ -1253,48 +1292,48 @@
       return `
         <div class="view-animate max-w-2xl mx-auto space-y-8">
           <div class="space-y-2">
-            <div class="font-mono text-[11px] tracking-[0.16em] text-[#64748B] uppercase">
+            <div class="font-mono text-[11px] tracking-[0.16em] text-[#B45309] font-semibold uppercase">
               DIGITAL VERTEX · CONTACT
             </div>
-            <h1 class="text-2xl sm:text-3xl font-bold text-white tracking-tight">
+            <h1 class="text-2xl sm:text-3xl font-extrabold text-[#18181B] tracking-tight">
               Get in Touch
             </h1>
-            <p class="text-sm text-[#94A3B8]">
+            <p class="text-sm text-[#57534E]">
               Questions about bulk student orders, COHF05D Mathematics tutoring, Business Studies, or PAT phases? Reach out directly.
             </p>
           </div>
 
-          <div class="bg-[#17202B] border border-[#24303F] rounded-lg p-5 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+          <div class="bg-white border border-[#E2DDD5] rounded-xl p-5 flex flex-col sm:flex-row sm:items-center justify-between gap-4 shadow-2xs">
             <div>
-              <div class="font-mono text-[10px] tracking-[0.15em] text-emerald-400 uppercase">DIRECT WHATSAPP</div>
-              <div class="text-sm font-bold text-white mt-0.5">Accolate Phasha · +27 66 264 6990</div>
+              <div class="font-mono text-[10px] tracking-[0.15em] text-[#155E4B] font-bold uppercase">DIRECT WHATSAPP</div>
+              <div class="text-sm font-bold text-[#18181B] mt-0.5">Accolate Phasha · +27 66 264 6990</div>
             </div>
             <a href="${WHATSAPP_CONFIG.displayUrl}" target="_blank" rel="noopener noreferrer"
-              class="bg-emerald-500 hover:bg-emerald-400 text-[#07150E] font-bold text-xs px-4 py-2.5 rounded-lg transition-colors text-center">
+              class="bg-[#155E4B] hover:bg-[#114B3C] text-white font-bold text-xs px-4 py-2.5 rounded-lg transition-colors text-center">
               Chat on WhatsApp ↗
             </a>
           </div>
 
-          <form onsubmit="submitContactForm(event)" class="bg-[#17202B] border border-[#24303F] rounded-lg p-5 sm:p-6 space-y-4">
+          <form onsubmit="submitContactForm(event)" class="bg-white border border-[#E2DDD5] rounded-xl p-5 sm:p-6 space-y-4 shadow-2xs">
             <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
               <div>
-                <label class="block text-xs font-medium text-slate-300 mb-1.5">Your name *</label>
+                <label class="block text-xs font-semibold text-[#18181B] mb-1.5">Your name *</label>
                 <input type="text" required placeholder="Your name"
-                  class="w-full bg-[#101720] border border-[#24303F] focus:border-[#4DA3FF] rounded-lg px-3.5 py-2.5 text-xs sm:text-sm text-white focus:outline-none" />
+                  class="w-full bg-[#FBF9F5] border border-[#CBC4B8] focus:border-[#B45309] rounded-lg px-3.5 py-2.5 text-xs sm:text-sm text-[#18181B] focus:outline-none" />
               </div>
               <div>
-                <label class="block text-xs font-medium text-slate-300 mb-1.5">Email or WhatsApp *</label>
+                <label class="block text-xs font-semibold text-[#18181B] mb-1.5">Email or WhatsApp *</label>
                 <input type="text" required placeholder="you@example.com / 072..."
-                  class="w-full bg-[#101720] border border-[#24303F] focus:border-[#4DA3FF] rounded-lg px-3.5 py-2.5 text-xs sm:text-sm text-white focus:outline-none" />
+                  class="w-full bg-[#FBF9F5] border border-[#CBC4B8] focus:border-[#B45309] rounded-lg px-3.5 py-2.5 text-xs sm:text-sm text-[#18181B] focus:outline-none" />
               </div>
             </div>
             <div>
-              <label class="block text-xs font-medium text-slate-300 mb-1.5">Message *</label>
+              <label class="block text-xs font-semibold text-[#18181B] mb-1.5">Message *</label>
               <textarea rows="4" required placeholder="How can we help?"
-                class="w-full bg-[#101720] border border-[#24303F] focus:border-[#4DA3FF] rounded-lg px-3.5 py-2.5 text-xs sm:text-sm text-white focus:outline-none"></textarea>
+                class="w-full bg-[#FBF9F5] border border-[#CBC4B8] focus:border-[#B45309] rounded-lg px-3.5 py-2.5 text-xs sm:text-sm text-[#18181B] focus:outline-none"></textarea>
             </div>
             <button type="submit"
-              class="bg-[#4DA3FF] hover:bg-[#3B8CE8] text-[#0B1219] font-semibold text-xs sm:text-sm px-5 py-2.5 rounded-lg transition-colors">
+              class="bg-[#B45309] hover:bg-[#92400E] text-white font-semibold text-xs sm:text-sm px-5 py-2.5 rounded-lg transition-colors">
               Send message
             </button>
           </form>
