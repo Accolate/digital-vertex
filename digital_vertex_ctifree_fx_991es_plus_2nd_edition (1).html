@@ -1,0 +1,1492 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Digital Vertex — Ctifree FX-991ES Plus 2nd Edition &amp; Tutoring</title>
+
+  <!-- Google Fonts: Inter & JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- EmailJS Browser SDK -->
+  <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+            mono: ['JetBrains Mono', 'monospace'],
+          },
+          colors: {
+            dv: {
+              bg: '#0E141C',
+              surface: '#17202B',
+              surfaceHover: '#1D2836',
+              border: '#24303F',
+              blue: '#4DA3FF',
+              blueHover: '#3B8CE8',
+              muted: '#94A3B8',
+              dim: '#64748B',
+            }
+          }
+        }
+      }
+    };
+  </script>
+
+  <style>
+    body {
+      background-color: #0E141C;
+      color: #F1F5F9;
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    /* Subtle grid lines matching the precision calculator brand */
+    .dv-grid-bg {
+      background-image:
+        linear-gradient(to right, rgba(36, 48, 63, 0.28) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(36, 48, 63, 0.28) 1px, transparent 1px);
+      background-size: 40px 40px;
+    }
+
+    /* Smooth transitions */
+    .view-animate {
+      animation: fadeSlideIn 0.22s ease-out forwards;
+    }
+
+    @keyframes fadeSlideIn {
+      from {
+        opacity: 0;
+        transform: translateY(6px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    /* Custom scrollbar */
+    ::-webkit-scrollbar {
+      width: 8px;
+      height: 8px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #0E141C;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #24303F;
+      border-radius: 4px;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: #334358;
+    }
+  </style>
+</head>
+<body class="min-h-screen flex flex-col justify-between selection:bg-[#4DA3FF] selection:text-[#0E141C]">
+
+  <!-- Top Navigation Bar -->
+  <header class="sticky top-0 z-40 bg-[#0E141C]/95 backdrop-blur-md border-b border-[#24303F]">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between">
+      <!-- Brand Logo -->
+      <button onclick="navigateTo('shop')" class="flex items-center gap-3 text-left group focus:outline-none">
+        <div class="w-8 h-8 rounded bg-[#4DA3FF] flex items-center justify-center text-[#0B1219] font-mono font-bold text-xs tracking-tighter shadow-sm group-hover:bg-[#3B8CE8] transition-colors">
+          DV
+        </div>
+        <span class="font-mono font-semibold text-xs sm:text-sm tracking-[0.18em] text-white uppercase">
+          DIGITAL VERTEX
+        </span>
+      </button>
+
+      <!-- Navigation Links -->
+      <nav class="flex items-center gap-1 sm:gap-3">
+        <button id="nav-shop" onclick="navigateTo('shop')"
+          class="px-3 py-1.5 rounded text-xs sm:text-sm font-medium transition-colors text-white bg-[#17202B]">
+          Shop
+        </button>
+        <button id="nav-tutoring" onclick="navigateTo('tutoring')"
+          class="px-3 py-1.5 rounded text-xs sm:text-sm font-medium transition-colors text-[#94A3B8] hover:text-white">
+          Tutoring &amp; PAT
+        </button>
+        <button id="nav-delivery" onclick="navigateTo('delivery')"
+          class="px-3 py-1.5 rounded text-xs sm:text-sm font-medium transition-colors text-[#94A3B8] hover:text-white">
+          Delivery
+        </button>
+        <button id="nav-contact" onclick="navigateTo('contact')"
+          class="px-3 py-1.5 rounded text-xs sm:text-sm font-medium transition-colors text-[#94A3B8] hover:text-white">
+          Contact
+        </button>
+        <button id="nav-cart" onclick="navigateTo('cart')"
+          class="ml-1 px-3 py-1.5 rounded border border-[#24303F] bg-[#17202B] hover:border-[#4DA3FF]/60 text-xs sm:text-sm font-medium text-white flex items-center gap-2 transition-colors">
+          <span>Cart</span>
+          <span id="header-cart-badge" class="hidden font-mono text-[11px] font-bold bg-[#4DA3FF] text-[#0B1219] px-1.5 py-0.2 rounded">0</span>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Main Content Container -->
+  <main id="app-main" class="flex-grow dv-grid-bg">
+    <div id="view-container" class="max-w-5xl mx-auto px-4 sm:px-6 py-10 sm:py-14">
+      <!-- Dynamic view content renders here -->
+    </div>
+  </main>
+
+  <!-- Minimalist Footer -->
+  <footer class="border-t border-[#24303F] bg-[#0B1017]">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 py-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-[#64748B]">
+      <div class="font-mono tracking-[0.14em] uppercase">
+        DIGITAL VERTEX · PRETORIA, SOUTH AFRICA
+      </div>
+      <div class="flex items-center gap-5">
+        <button onclick="navigateTo('shop')" class="hover:text-white transition-colors">Calculators</button>
+        <button onclick="navigateTo('tutoring')" class="hover:text-white transition-colors">Tutoring &amp; PAT</button>
+        <button onclick="navigateTo('delivery')" class="hover:text-white transition-colors">Delivery</button>
+        <button onclick="navigateTo('contact')" class="hover:text-white transition-colors">Contact</button>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Toast Notification -->
+  <div id="toast" class="fixed bottom-5 right-5 z-50 hidden transform transition-all duration-200">
+    <div class="bg-[#17202B] border border-[#4DA3FF]/50 text-white px-4 py-3 rounded-lg shadow-xl flex items-center gap-3 text-xs sm:text-sm">
+      <span class="w-2 h-2 rounded-full bg-[#4DA3FF]"></span>
+      <span id="toast-message">Added to cart</span>
+    </div>
+  </div>
+
+  <!-- Application Logic & Data -->
+  <script>
+    // =========================================================================
+    // EMAILJS & WHATSAPP CONFIGURATION
+    // =========================================================================
+    const EMAILJS_CONFIG = {
+      publicKey: 'YOUR_PUBLIC_KEY',       // Replace with your EmailJS Public Key
+      serviceId: 'YOUR_SERVICE_ID',       // Replace with your EmailJS Service ID
+      orderTemplateId: 'YOUR_TEMPLATE_ID',// Replace with your EmailJS Order Template ID
+      storeEmail: 'orders@digitalvertex.co.za'
+    };
+
+    const WHATSAPP_CONFIG = {
+      recipientName: 'Accolate Phasha',
+      phoneE164: '27662646990',
+      displayUrl: 'https://wa.me/27662646990'
+    };
+
+    // Initialize EmailJS safely if configured
+    try {
+      if (window.emailjs && EMAILJS_CONFIG.publicKey && EMAILJS_CONFIG.publicKey !== 'YOUR_PUBLIC_KEY') {
+        emailjs.init({ publicKey: EMAILJS_CONFIG.publicKey });
+      }
+    } catch (err) {
+      console.warn('EmailJS init skipped:', err);
+    }
+
+    // =========================================================================
+    // PRICING & PRODUCT CATALOGUE
+    // =========================================================================
+    const UNIT_PRICE = 350;
+    const TUTORING_BUNDLE_CALC_PRICE = 250; // ~30% off special when enrolled in 1-on-1 Mathematics COHF05D tutoring
+
+    const REAL_IMAGES = {
+      pink: [
+        'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSQbN3pmtE0mLY_4fWI0Dc17AyhLkweOubxu_rohjhVXw&s=10'
+      ],
+      white: [
+        'https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcS28o1r64WmWUSNoApiF8_gPCdWE-mjnikw2-bCDmEiHtiBuopeGzfUC9C8OCZ5P1QifrBB1KNsRcJQVWLTsck4ngjdUmlZqAVxq9C1yi_A&usqp=CAc'
+      ],
+      black: [
+        'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQKrwwxr_yhwwa2UqvHRI3gzL3jfM2ipdJD8zSbAcoJu7bm8V1NsK4nmxg&s=10'
+      ],
+      green: [
+        'https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcSpk7VNFpiMixfo_MzUR-5jP0ff4mJPtToccIR72Uc1mHFaCKfbih4c58GFawkfRkhb1PjdO3wA8k-v2X4XYdL_mGQoSxNuig8Iw5K12GnTo_BYxJW2EJZbL4CixsFOjiWlRlO-Fw&usqp=CAc'
+      ]
+    };
+
+    const PRODUCTS = {
+      pink: {
+        id: 'pink',
+        name: 'Pink',
+        swatch: '#F472B6',
+        description: 'Soft rose-pink body with crisp white function keys and matching protective slide-on hard case.'
+      },
+      white: {
+        id: 'white',
+        name: 'White',
+        swatch: '#F8FAFC',
+        description: 'Clean arctic-white matte shell with high-contrast dark legends and matching slide-on hard cover.'
+      },
+      black: {
+        id: 'black',
+        name: 'Black',
+        swatch: '#1E293B',
+        description: 'Classic graphite-black chassis with metallic-accented replay pad and matching protective hard case.'
+      },
+      green: {
+        id: 'green',
+        name: 'Lime Green',
+        swatch: '#4ADE80',
+        description: 'Vibrant lime-green finish with easy-read keypad and matching protective slide-on hard cover.'
+      }
+    };
+
+    const PRODUCT_LIST = Object.values(PRODUCTS);
+
+    // =========================================================================
+    // TUTORING & ACADEMIC SERVICES CATALOGUE
+    // =========================================================================
+    const TUTORING_SERVICES = {
+      'math-cohf05d': {
+        id: 'math-cohf05d',
+        name: '1-on-1 Mathematics COHF05D Tutoring',
+        badge: '1-ON-1 TUTORING · MONTHLY',
+        price: 300,
+        unitLabel: 'per month',
+        billingSuffix: '/ month',
+        optionLabel: 'Preferred Session Format',
+        options: ['Online (Zoom / Teams)', 'In-Person (Pretoria / Gauteng)', 'Hybrid (Online & In-Person)'],
+        description: 'Dedicated one-on-one coaching tailored to COHF05D Mathematics modules, exam preparation, step-by-step problem solving, and weekly progress tracking.',
+        highlights: [
+          'Personalised 1-on-1 pacing & past-paper walkthroughs',
+          'Unlocks Ctifree FX-991ES Plus 2nd Ed at R250 (~30% off)',
+          'Flexible weekly scheduling'
+        ]
+      },
+      'business-studies-10-12': {
+        id: 'business-studies-10-12',
+        name: 'Grade 10 – 12 Business Studies Tutoring',
+        badge: 'FET PHASE · MONTHLY',
+        price: 150,
+        unitLabel: 'per month',
+        billingSuffix: '/ month',
+        optionLabel: 'Select Grade',
+        options: ['Grade 10', 'Grade 11', 'Grade 12 (Matric)'],
+        description: 'Structured CAPS-aligned Business Studies tutoring covering business environments, ventures, roles, operations, and essay/case-study exam techniques.',
+        highlights: [
+          'CAPS & NSC exam-focused notes and essay structures',
+          'Covers Grade 10, Grade 11, and Grade 12 syllabi',
+          'Affordable monthly support'
+        ]
+      },
+      'computer-pat-task': {
+        id: 'computer-pat-task',
+        name: 'Computer Practical Assignment Task (PAT)',
+        badge: 'PRACTICAL PROJECT · PER PHASE',
+        price: 150,
+        unitLabel: 'per phase',
+        billingSuffix: '/ phase',
+        optionLabel: 'Select PAT Phase',
+        options: ['Phase 1', 'Phase 2', 'Phase 3'],
+        description: 'Guided practical assistance and technical structuring for your Computer Applications Technology (CAT) or IT Practical Assignment Task per phase.',
+        highlights: [
+          'Step-by-step guidance per PAT phase requirement',
+          'Documentation, database/spreadsheet & logic review',
+          'Book individual phases as needed'
+        ]
+      }
+    };
+
+    const TUTORING_LIST = Object.values(TUTORING_SERVICES);
+
+    const PROVINCES = [
+      'Gauteng',
+      'Western Cape',
+      'KwaZulu-Natal',
+      'Eastern Cape',
+      'Free State',
+      'Limpopo',
+      'Mpumalanga',
+      'North West',
+      'Northern Cape'
+    ];
+
+    // =========================================================================
+    // APPLICATION STATE
+    // =========================================================================
+    const appState = {
+      view: 'shop',
+      activeColour: 'pink',
+      activeImageIdx: 0,
+      detailQty: 1,
+      serviceSelections: {
+        'math-cohf05d': 'Online (Zoom / Teams)',
+        'business-studies-10-12': 'Grade 12 (Matric)',
+        'computer-pat-task': 'Phase 1'
+      },
+      cart: [],
+      lastOrder: null,
+      contactSent: false
+    };
+
+    // =========================================================================
+    // PRICING & CATALOG HELPERS
+    // =========================================================================
+    function formatZAR(amount) {
+      return 'R' + Number(amount || 0).toFixed(2);
+    }
+
+    // Checks if the cart currently includes 1-on-1 Mathematics COHF05D tutoring
+    function hasTutoringInCart() {
+      return appState.cart.some(item => {
+        const id = item.id || item.colour;
+        return id === 'math-cohf05d';
+      });
+    }
+
+    // Returns active calculator unit price (R250 if Mathematics COHF05D tutoring is in cart, else R350)
+    function getActiveCalcPrice() {
+      return hasTutoringInCart() ? TUTORING_BUNDLE_CALC_PRICE : UNIT_PRICE;
+    }
+
+    function getCatalogItem(itemId) {
+      if (PRODUCTS[itemId]) {
+        const p = PRODUCTS[itemId];
+        const hasBundleDiscount = hasTutoringInCart();
+        return {
+          id: p.id,
+          type: 'product',
+          name: p.name + ' — Ctifree FX-991ES Plus 2nd Ed',
+          shortName: p.name,
+          subtitle: hasBundleDiscount ? 'FX-991ES PLUS · MATHS SPECIAL (~30% OFF)' : 'FX-991ES PLUS · 2ND ED',
+          price: getActiveCalcPrice(),
+          originalPrice: UNIT_PRICE,
+          discounted: hasBundleDiscount,
+          unitLabel: 'each',
+          colour: p.id
+        };
+      }
+      if (TUTORING_SERVICES[itemId]) {
+        const s = TUTORING_SERVICES[itemId];
+        return {
+          id: s.id,
+          type: 'service',
+          name: s.name,
+          shortName: s.name,
+          subtitle: s.badge,
+          price: s.price,
+          originalPrice: s.price,
+          discounted: false,
+          unitLabel: s.unitLabel
+        };
+      }
+      return null;
+    }
+
+    function getCartCount() {
+      return appState.cart.reduce((sum, item) => sum + item.qty, 0);
+    }
+
+    function getCartSubtotal() {
+      return appState.cart.reduce((sum, item) => {
+        const info = getCatalogItem(item.id || item.colour);
+        return sum + (info ? info.price * item.qty : 0);
+      }, 0);
+    }
+
+    function addItemToCart(itemId, qty = 1, option = '') {
+      const normalizedOption = option || '';
+      const existing = appState.cart.find(
+        i => (i.id || i.colour) === itemId && (i.option || '') === normalizedOption
+      );
+      if (existing) {
+        existing.qty += qty;
+      } else {
+        appState.cart.push({
+          id: itemId,
+          colour: PRODUCTS[itemId] ? itemId : undefined,
+          option: normalizedOption,
+          qty
+        });
+      }
+      updateHeaderCart();
+    }
+
+    function updateHeaderCart() {
+      const badge = document.getElementById('header-cart-badge');
+      if (!badge) return;
+      const count = getCartCount();
+      if (count > 0) {
+        badge.textContent = count;
+        badge.classList.remove('hidden');
+      } else {
+        badge.classList.add('hidden');
+      }
+    }
+
+    function showToast(message) {
+      const toast = document.getElementById('toast');
+      const msgEl = document.getElementById('toast-message');
+      if (!toast || !msgEl) return;
+      msgEl.textContent = message;
+      toast.classList.remove('hidden');
+      clearTimeout(window.__toastTimer);
+      window.__toastTimer = setTimeout(() => {
+        toast.classList.add('hidden');
+      }, 2800);
+    }
+
+    // =========================================================================
+    // NAVIGATION
+    // =========================================================================
+    function navigateTo(view, param) {
+      appState.view = view;
+      if (view === 'product' && param && PRODUCTS[param]) {
+        appState.activeColour = param;
+        appState.activeImageIdx = 0;
+        appState.detailQty = 1;
+      }
+      updateActiveNavStyles();
+      renderCurrentView();
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    function updateActiveNavStyles() {
+      const navIds = ['shop', 'tutoring', 'delivery', 'contact'];
+      navIds.forEach(id => {
+        const el = document.getElementById('nav-' + id);
+        if (!el) return;
+        const isActive = appState.view === id || (id === 'shop' && appState.view === 'product');
+        if (isActive) {
+          el.className = 'px-3 py-1.5 rounded text-xs sm:text-sm font-medium transition-colors text-white bg-[#17202B]';
+        } else {
+          el.className = 'px-3 py-1.5 rounded text-xs sm:text-sm font-medium transition-colors text-[#94A3B8] hover:text-white';
+        }
+      });
+    }
+
+    // =========================================================================
+    // ARTWORK & IMAGE RENDERER
+    // =========================================================================
+    function renderCalculatorArtwork(colourId, imageIdx = 0, mode = 'card') {
+      const prod = PRODUCTS[colourId] || PRODUCTS['pink'];
+      const imgs = REAL_IMAGES[colourId] || [];
+      const src = imgs[imageIdx] || imgs[0] || '';
+      const fallbackUrl = `https://placehold.co/600x600/ffffff/0E141C?text=${encodeURIComponent(prod.name + ' FX-991ES Plus')}`;
+      const imgClass = mode === 'detail'
+        ? 'max-h-[340px] sm:max-h-[400px] w-auto object-contain rounded'
+        : 'max-h-full max-w-full w-auto object-contain';
+
+      return `
+        <img
+          src="${src}"
+          alt="${prod.name} Ctifree FX-991ES Plus 2nd Edition"
+          onerror="this.onerror=null;this.src='${fallbackUrl}';"
+          class="${imgClass}"
+        />
+      `;
+    }
+
+    // =========================================================================
+    // TUTORING CARDS GRID COMPONENT
+    // =========================================================================
+    function renderTutoringCardsGrid() {
+      return `
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-5">
+          ${TUTORING_LIST.map(svc => {
+            const selectedOpt = appState.serviceSelections[svc.id] || svc.options[0];
+            const isMath = svc.id === 'math-cohf05d';
+            return `
+              <div class="bg-[#17202B] border ${isMath ? 'border-[#4DA3FF]/50' : 'border-[#24303F]'} rounded-lg p-5 flex flex-col justify-between gap-5">
+                <div class="space-y-3">
+                  <div class="flex items-center justify-between gap-2">
+                    <span class="font-mono text-[10px] tracking-[0.14em] text-[#4DA3FF] uppercase">${svc.badge}</span>
+                    ${isMath ? `<span class="font-mono text-[10px] font-bold bg-emerald-500/15 text-emerald-300 border border-emerald-500/30 px-2 py-0.5 rounded">UNLOCKS R250 CALC</span>` : ''}
+                  </div>
+                  <h3 class="text-base font-bold text-white leading-snug">${svc.name}</h3>
+                  <div class="flex items-baseline gap-1.5">
+                    <span class="font-mono text-2xl font-bold text-white tabular-nums">${formatZAR(svc.price)}</span>
+                    <span class="font-mono text-xs text-[#64748B]">${svc.billingSuffix}</span>
+                  </div>
+                  <p class="text-xs text-[#94A3B8] leading-relaxed">${svc.description}</p>
+                  <ul class="space-y-1.5 pt-1">
+                    ${svc.highlights.map(h => `
+                      <li class="flex items-start gap-2 text-xs text-slate-300">
+                        <span class="text-[#4DA3FF] font-mono mt-0.5">✓</span>
+                        <span>${h}</span>
+                      </li>
+                    `).join('')}
+                  </ul>
+                </div>
+
+                <div class="space-y-3 pt-3 border-t border-[#24303F]">
+                  <div>
+                    <label class="block font-mono text-[10px] tracking-[0.14em] text-[#64748B] uppercase mb-1.5">${svc.optionLabel}</label>
+                    <select onchange="updateServiceSelection('${svc.id}', this.value)"
+                      class="w-full bg-[#101720] border border-[#24303F] focus:border-[#4DA3FF] rounded-lg px-3 py-2 text-xs text-white focus:outline-none">
+                      ${svc.options.map(opt => `
+                        <option value="${opt}" ${opt === selectedOpt ? 'selected' : ''}>${opt}</option>
+                      `).join('')}
+                    </select>
+                  </div>
+                  <button onclick="handleAddServiceToCart('${svc.id}')"
+                    class="w-full bg-[#4DA3FF] hover:bg-[#3B8CE8] text-[#0B1219] font-semibold text-xs py-2.5 px-4 rounded-lg transition-colors">
+                    Add to cart · ${formatZAR(svc.price)}
+                  </button>
+                </div>
+              </div>
+            `;
+          }).join('')}
+        </div>
+      `;
+    }
+
+    // =========================================================================
+    // VIEW 1: SHOP (CALCULATORS + TUTORING PREVIEW)
+    // =========================================================================
+    function renderShopView() {
+      const activeCalcPrice = getActiveCalcPrice();
+      const hasBundleDiscount = hasTutoringInCart();
+
+      const cardsHtml = PRODUCT_LIST.map(prod => `
+        <div onclick="navigateTo('product', '${prod.id}')"
+          class="group bg-[#17202B] hover:bg-[#1D2836] border border-[#24303F] hover:border-[#334358] rounded-lg overflow-hidden cursor-pointer transition-all flex flex-col">
+          <div class="relative bg-white h-64 sm:h-72 p-4 flex items-center justify-center overflow-hidden">
+            <span class="absolute top-3 left-3 w-3 h-3 rounded-full border border-black/15 shadow-sm z-10" style="background-color: ${prod.swatch};"></span>
+            ${hasBundleDiscount ? `<span class="absolute top-3 right-3 bg-emerald-500 text-[#07150E] font-mono font-bold text-[10px] px-2 py-0.5 rounded shadow z-10">~30% OFF · R250</span>` : ''}
+            <div class="w-full h-full transform group-hover:scale-[1.03] transition-transform duration-300 flex items-center justify-center">
+              ${renderCalculatorArtwork(prod.id, 0, 'card')}
+            </div>
+          </div>
+          <div class="p-4 flex items-end justify-between gap-2 bg-[#17202B] group-hover:bg-[#1D2836] transition-colors">
+            <div>
+              <div class="text-sm font-bold text-white group-hover:text-[#4DA3FF] transition-colors">${prod.name}</div>
+              <div class="font-mono text-[10px] tracking-[0.14em] text-[#64748B] uppercase mt-1">
+                FX-991ES PLUS · 2ND ED
+              </div>
+            </div>
+            <div class="flex items-center gap-1.5">
+              ${hasBundleDiscount ? `<span class="font-mono text-[11px] text-[#64748B] line-through tabular-nums">${formatZAR(UNIT_PRICE)}</span>` : ''}
+              <span class="font-mono text-xs font-semibold ${hasBundleDiscount ? 'text-emerald-400' : 'text-white'} tabular-nums">${formatZAR(activeCalcPrice)}</span>
+              <span class="text-[#64748B] group-hover:text-[#4DA3FF] group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-all text-xs">↗</span>
+            </div>
+          </div>
+        </div>
+      `).join('');
+
+      return `
+        <div class="view-animate space-y-10">
+          <!-- Mathematics Tutoring Bundle Special Banner -->
+          <div class="bg-gradient-to-r from-[#17202B] via-[#182738] to-[#17202B] border border-[#4DA3FF]/40 rounded-lg p-4 sm:p-5 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+            <div class="space-y-1">
+              <div class="inline-flex items-center gap-2 font-mono text-[10px] tracking-[0.16em] text-emerald-400 uppercase">
+                <span class="w-2 h-2 rounded-full bg-emerald-400"></span>
+                <span>MATHEMATICS STUDENT SPECIAL · ~30% OFF CALCULATOR</span>
+              </div>
+              <p class="text-xs sm:text-sm text-white font-semibold">
+                Join <span class="text-[#4DA3FF]">1-on-1 Mathematics COHF05D Tutoring</span> &amp; get the Ctifree FX-991ES Plus 2nd Edition for <span class="font-mono text-emerald-400 font-bold">R250.00</span> <span class="text-[#94A3B8] font-normal">(save R100 off R350)</span>.
+              </p>
+            </div>
+            ${hasBundleDiscount
+              ? `<span class="inline-flex items-center gap-1.5 bg-emerald-500/15 border border-emerald-500/40 text-emerald-300 font-mono text-[11px] font-semibold px-3.5 py-2 rounded-lg flex-shrink-0">✓ R250 Maths Special Active</span>`
+              : `<button onclick="navigateTo('tutoring')" class="bg-[#4DA3FF] hover:bg-[#3B8CE8] text-[#0B1219] font-semibold text-xs px-4 py-2.5 rounded-lg flex-shrink-0 transition-colors">
+                   Join Maths Tutoring to Unlock →
+                 </button>`
+            }
+          </div>
+
+          <div class="flex flex-col md:flex-row md:items-end justify-between gap-6">
+            <div class="space-y-2.5 max-w-2xl">
+              <div class="font-mono text-[11px] tracking-[0.16em] text-[#64748B] uppercase">
+                DIGITAL VERTEX · SHOP
+              </div>
+              <h1 class="text-3xl sm:text-4xl font-bold text-white tracking-tight">
+                Ctifree FX-991ES Plus 2nd Edition
+              </h1>
+              <p class="text-sm text-[#94A3B8] leading-relaxed">
+                Four colourways, identical specification. 417 functions, Natural-V.P.A.M. display, Twin Power solar and battery.
+              </p>
+            </div>
+            <div class="bg-[#17202B] border border-[#24303F] rounded-lg px-5 py-3.5 flex-shrink-0 self-start md:self-end">
+              <div class="font-mono text-[10px] tracking-[0.16em] text-[#64748B] uppercase">
+                ${hasBundleDiscount ? 'TUTORING STUDENT PRICE (~30% OFF)' : 'STANDARD PRICE'}
+              </div>
+              <div class="flex items-baseline gap-2 mt-0.5">
+                <span class="font-mono text-xl font-bold ${hasBundleDiscount ? 'text-emerald-400' : 'text-white'} tabular-nums">${formatZAR(activeCalcPrice)}</span>
+                ${hasBundleDiscount ? `<span class="font-mono text-xs text-[#64748B] line-through tabular-nums">${formatZAR(UNIT_PRICE)}</span>` : ''}
+              </div>
+            </div>
+          </div>
+
+          <!-- 4 Colourway Grid -->
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
+            ${cardsHtml}
+          </div>
+
+          <!-- Tutoring & Academic Services Section on Shop -->
+          <div class="pt-6 border-t border-[#24303F] space-y-6">
+            <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4">
+              <div class="space-y-1.5">
+                <div class="font-mono text-[11px] tracking-[0.16em] text-[#64748B] uppercase">
+                  ACADEMIC COACHING · MONTHLY &amp; PHASE SUPPORT
+                </div>
+                <h2 class="text-xl sm:text-2xl font-bold text-white tracking-tight">
+                  1-on-1 Tutoring &amp; Practical Assignment Tasks
+                </h2>
+              </div>
+              <button onclick="navigateTo('tutoring')" class="text-xs font-semibold text-[#4DA3FF] hover:text-white transition-colors self-start sm:self-end">
+                View full tutoring details →
+              </button>
+            </div>
+
+            ${renderTutoringCardsGrid()}
+          </div>
+        </div>
+      `;
+    }
+
+    // =========================================================================
+    // VIEW 2: PRODUCT DETAIL
+    // =========================================================================
+    function renderProductDetailView() {
+      const prod = PRODUCTS[appState.activeColour] || PRODUCTS['pink'];
+      const images = REAL_IMAGES[prod.id] || [];
+      const activeIdx = Math.min(appState.activeImageIdx, Math.max(0, images.length - 1));
+      const activeCalcPrice = getActiveCalcPrice();
+      const hasBundleDiscount = hasTutoringInCart();
+      const lineTotal = appState.detailQty * activeCalcPrice;
+
+      const colourPillsHtml = PRODUCT_LIST.map(c => {
+        const isSelected = c.id === prod.id;
+        return `
+          <button onclick="switchDetailColour('${c.id}')"
+            class="flex items-center gap-2 px-3 py-1.5 rounded-lg text-xs font-medium border transition-all ${
+              isSelected
+                ? 'bg-[#17202B] border-[#4DA3FF] text-white shadow-sm'
+                : 'bg-[#101720] border-[#24303F] text-[#94A3B8] hover:text-white hover:border-[#334358]'
+            }">
+            <span class="w-2.5 h-2.5 rounded-full border border-white/20" style="background-color: ${c.swatch};"></span>
+            <span>${c.name}</span>
+          </button>
+        `;
+      }).join('');
+
+      const otherColoursHtml = PRODUCT_LIST.filter(c => c.id !== prod.id).map(c => `
+        <div onclick="navigateTo('product', '${c.id}')"
+          class="group bg-[#17202B] hover:bg-[#1D2836] border border-[#24303F] rounded-lg p-3.5 flex items-center justify-between cursor-pointer transition-colors">
+          <div class="flex items-center gap-3">
+            <span class="w-3 h-3 rounded-full border border-white/20" style="background-color: ${c.swatch};"></span>
+            <div>
+              <div class="text-xs font-bold text-white group-hover:text-[#4DA3FF] transition-colors">${c.name}</div>
+              <div class="font-mono text-[10px] text-[#64748B]">FX-991ES PLUS</div>
+            </div>
+          </div>
+          <div class="font-mono text-xs font-semibold ${hasBundleDiscount ? 'text-emerald-400' : 'text-white'} tabular-nums">${formatZAR(activeCalcPrice)}</div>
+        </div>
+      `).join('');
+
+      const specs = [
+        ['Model', 'Ctifree FX-991ES Plus (2nd Edition)'],
+        ['Functions', '417 Built-in Scientific Functions'],
+        ['Display', 'Natural-V.P.A.M. Textbook Dot-Matrix'],
+        ['Power', 'Twin Power (Solar + LR44 Button Battery)'],
+        ['Included', 'Slide-on Hard Protective Cover & Manual']
+      ];
+
+      return `
+        <div class="view-animate space-y-10">
+          <div>
+            <button onclick="navigateTo('shop')" class="inline-flex items-center gap-2 text-xs font-medium text-[#94A3B8] hover:text-white transition-colors">
+              <span>←</span>
+              <span>Back to all colourways</span>
+            </button>
+          </div>
+
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+            <!-- Left Gallery -->
+            <div class="lg:col-span-6 bg-white rounded-lg p-6 sm:p-10 flex items-center justify-center min-h-[340px] sm:min-h-[440px] relative">
+              <span class="absolute top-4 left-4 inline-flex items-center gap-2 bg-[#0E141C]/90 text-white font-mono text-[10px] px-2.5 py-1 rounded">
+                <span class="w-2 h-2 rounded-full" style="background-color: ${prod.swatch};"></span>
+                <span>${prod.name.toUpperCase()}</span>
+              </span>
+              ${hasBundleDiscount ? `<span class="absolute top-4 right-4 bg-emerald-500 text-[#07150E] font-mono font-bold text-[10px] px-2.5 py-1 rounded shadow">~30% OFF · R250</span>` : ''}
+              ${renderCalculatorArtwork(prod.id, activeIdx, 'detail')}
+            </div>
+
+            <!-- Right Details & Purchase Controls -->
+            <div class="lg:col-span-6 space-y-6">
+              <div class="space-y-2">
+                <div class="font-mono text-[11px] tracking-[0.16em] text-[#64748B] uppercase">
+                  CTIFREE · SCIENTIFIC CALCULATOR
+                </div>
+                <h1 class="text-2xl sm:text-3xl font-bold text-white tracking-tight">
+                  ${prod.name} — FX-991ES Plus 2nd Edition
+                </h1>
+                <p class="text-sm text-[#94A3B8] leading-relaxed">
+                  ${prod.description}
+                </p>
+              </div>
+
+              <div class="space-y-1">
+                <div class="flex items-baseline gap-2.5">
+                  <div class="font-mono text-2xl font-bold ${hasBundleDiscount ? 'text-emerald-400' : 'text-white'} tabular-nums">${formatZAR(activeCalcPrice)}</div>
+                  ${hasBundleDiscount ? `<div class="font-mono text-sm text-[#64748B] line-through tabular-nums">${formatZAR(UNIT_PRICE)}</div>` : ''}
+                </div>
+                <div class="font-mono text-[10px] tracking-[0.15em] text-[#64748B] uppercase">
+                  ${hasBundleDiscount ? 'MATHEMATICS COHF05D STUDENT SPECIAL APPLIED (~30% OFF)' : 'INCL. VAT · OR R250 (~30% OFF) WITH MATHEMATICS COHF05D TUTORING'}
+                </div>
+              </div>
+
+              ${!hasBundleDiscount ? `
+                <div class="bg-[#17202B] border border-[#4DA3FF]/30 rounded-lg p-3.5 flex items-center justify-between gap-3">
+                  <div class="text-xs text-[#94A3B8]">
+                    <span class="text-white font-semibold">Maths Tutoring Special:</span> Join <span class="text-white font-medium">1-on-1 Mathematics COHF05D Tutoring</span> first and get this calculator for <span class="font-mono text-emerald-400 font-bold">R250.00</span> (~30% off).
+                  </div>
+                  <button onclick="navigateTo('tutoring')" class="text-xs font-semibold text-[#4DA3FF] hover:text-white whitespace-nowrap">
+                    View Tutoring →
+                  </button>
+                </div>
+              ` : ''}
+
+              <!-- Colour Selector -->
+              <div class="space-y-2.5 pt-2 border-t border-[#24303F]">
+                <div class="font-mono text-[10px] tracking-[0.15em] text-[#64748B] uppercase">
+                  SELECT COLOURWAY
+                </div>
+                <div class="flex flex-wrap gap-2">
+                  ${colourPillsHtml}
+                </div>
+              </div>
+
+              <!-- Quantity & Actions -->
+              <div class="space-y-3 pt-2 border-t border-[#24303F]">
+                <div class="flex items-center justify-between">
+                  <span class="font-mono text-[10px] tracking-[0.15em] text-[#64748B] uppercase">QUANTITY</span>
+                  <div class="inline-flex items-center bg-[#17202B] border border-[#24303F] rounded-lg">
+                    <button onclick="updateDetailQty(-1)" class="px-3.5 py-2 text-sm text-[#94A3B8] hover:text-white font-mono">−</button>
+                    <span class="px-3.5 py-2 text-xs font-mono font-bold text-white tabular-nums">${appState.detailQty}</span>
+                    <button onclick="updateDetailQty(1)" class="px-3.5 py-2 text-sm text-[#94A3B8] hover:text-white font-mono">+</button>
+                  </div>
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 pt-1">
+                  <button onclick="handleDetailAddToCart()"
+                    class="w-full bg-[#17202B] hover:bg-[#1D2836] border border-[#24303F] hover:border-[#4DA3FF] text-white font-semibold text-xs sm:text-sm py-3 px-4 rounded-lg transition-colors">
+                    Add to cart · ${formatZAR(lineTotal)}
+                  </button>
+                  <button onclick="handleBuyNow()"
+                    class="w-full bg-[#4DA3FF] hover:bg-[#3B8CE8] text-[#0B1219] font-semibold text-xs sm:text-sm py-3 px-4 rounded-lg transition-colors">
+                    Buy now
+                  </button>
+                </div>
+              </div>
+
+              <!-- Technical Specs Table -->
+              <div class="bg-[#17202B] border border-[#24303F] rounded-lg divide-y divide-[#24303F]">
+                ${specs.map(([k, v]) => `
+                  <div class="px-4 py-2.5 flex items-center justify-between gap-4 text-xs">
+                    <span class="font-mono text-[11px] text-[#64748B]">${k}</span>
+                    <span class="text-slate-200 font-medium text-right">${v}</span>
+                  </div>
+                `).join('')}
+              </div>
+            </div>
+          </div>
+
+          <!-- Other Colourways -->
+          <div class="pt-6 border-t border-[#24303F] space-y-4">
+            <div class="font-mono text-[10px] tracking-[0.16em] text-[#64748B] uppercase">
+              OTHER COLOURWAYS
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+              ${otherColoursHtml}
+            </div>
+          </div>
+        </div>
+      `;
+    }
+
+    // =========================================================================
+    // VIEW 3: TUTORING & PRACTICAL ASSIGNMENT TASKS
+    // =========================================================================
+    function renderTutoringView() {
+      return `
+        <div class="view-animate space-y-8">
+          <div class="flex flex-col md:flex-row md:items-end justify-between gap-6">
+            <div class="space-y-2.5 max-w-2xl">
+              <div class="font-mono text-[11px] tracking-[0.16em] text-[#64748B] uppercase">
+                DIGITAL VERTEX · TUTORING &amp; PAT
+              </div>
+              <h1 class="text-3xl sm:text-4xl font-bold text-white tracking-tight">
+                1-on-1 Tutoring &amp; Practical Assignment Support
+              </h1>
+              <p class="text-sm text-[#94A3B8] leading-relaxed">
+                Personalised academic coaching for COHF05D Mathematics, Grade 10–12 Business Studies, and Computer Practical Assignment Tasks (PAT).
+              </p>
+            </div>
+            <button onclick="navigateTo('shop')" class="self-start md:self-end bg-[#17202B] hover:bg-[#1D2836] border border-[#24303F] text-xs font-semibold text-white px-4 py-2.5 rounded-lg transition-colors">
+              ← Browse calculators
+            </button>
+          </div>
+
+          <!-- Tutoring Student Calculator Perk Callout -->
+          <div class="bg-emerald-500/10 border border-emerald-500/30 rounded-lg p-4 sm:p-5 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+            <div class="space-y-1">
+              <div class="font-mono text-[10px] tracking-[0.16em] text-emerald-400 uppercase font-bold">
+                MATHEMATICS STUDENT PERK · ~30% OFF CALCULATOR
+              </div>
+              <p class="text-xs text-slate-200 leading-relaxed">
+                Enrol in <span class="text-white font-semibold">1-on-1 Mathematics COHF05D Tutoring</span> and automatically unlock the <span class="text-white font-semibold">Ctifree FX-991ES Plus 2nd Edition</span> for <span class="font-mono text-emerald-400 font-bold">R250.00</span> instead of R350.00.
+              </p>
+            </div>
+            <span class="font-mono text-xs font-bold text-emerald-400 bg-[#101720] border border-emerald-500/30 px-3 py-1.5 rounded-lg self-start sm:self-center whitespace-nowrap">
+              SAVE R100
+            </span>
+          </div>
+
+          ${renderTutoringCardsGrid()}
+        </div>
+      `;
+    }
+
+    // =========================================================================
+    // VIEW 4: CART
+    // =========================================================================
+    function renderCartView() {
+      const subtotal = getCartSubtotal();
+      const count = getCartCount();
+      const hasBundleDiscount = hasTutoringInCart();
+
+      if (appState.cart.length === 0) {
+        return `
+          <div class="view-animate max-w-xl mx-auto text-center py-14 space-y-5">
+            <div class="font-mono text-[11px] tracking-[0.16em] text-[#64748B] uppercase">
+              DIGITAL VERTEX · CART
+            </div>
+            <h1 class="text-2xl sm:text-3xl font-bold text-white">Your cart is empty</h1>
+            <p class="text-sm text-[#94A3B8]">
+              Choose from four Ctifree FX-991ES Plus 2nd Edition colourways or enrol in 1-on-1 tutoring and PAT support.
+            </p>
+            <div class="flex flex-wrap items-center justify-center gap-3 pt-2">
+              <button onclick="navigateTo('shop')"
+                class="bg-[#4DA3FF] hover:bg-[#3B8CE8] text-[#0B1219] font-semibold text-xs sm:text-sm px-5 py-2.5 rounded-lg transition-colors">
+                Browse calculators
+              </button>
+              <button onclick="navigateTo('tutoring')"
+                class="bg-[#17202B] hover:bg-[#1D2836] border border-[#24303F] text-white font-semibold text-xs sm:text-sm px-5 py-2.5 rounded-lg transition-colors">
+                Explore tutoring
+              </button>
+            </div>
+          </div>
+        `;
+      }
+
+      const itemsHtml = appState.cart.map((item, idx) => {
+        const itemId = item.id || item.colour;
+        const info = getCatalogItem(itemId);
+        if (!info) return '';
+        const prod = PRODUCTS[itemId];
+        const qtyUnitSuffix = info.type === 'service' ? info.unitLabel : '';
+
+        return `
+          <div class="bg-[#17202B] border border-[#24303F] rounded-lg p-4 sm:p-5 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+            <div class="flex items-center gap-4">
+              ${prod ? `
+                <div class="w-16 h-16 bg-white rounded-lg p-1.5 flex items-center justify-center flex-shrink-0">
+                  ${renderCalculatorArtwork(prod.id, 0, 'card')}
+                </div>
+              ` : `
+                <div class="w-16 h-16 bg-[#101720] border border-[#24303F] rounded-lg flex items-center justify-center flex-shrink-0 font-mono text-xs font-bold text-[#4DA3FF]">
+                  EDU
+                </div>
+              `}
+              <div class="space-y-1">
+                <div class="text-sm font-bold text-white">${info.name}</div>
+                <div class="font-mono text-[10px] tracking-[0.14em] ${info.discounted ? 'text-emerald-400' : 'text-[#64748B]'} uppercase">
+                  ${info.subtitle}${item.option ? ' · ' + item.option : ''}
+                </div>
+                <div class="flex items-center gap-2 text-xs">
+                  <span class="font-mono font-semibold ${info.discounted ? 'text-emerald-400' : 'text-slate-300'}">${formatZAR(info.price)}</span>
+                  ${info.discounted ? `<span class="font-mono text-[11px] text-[#64748B] line-through">${formatZAR(info.originalPrice)}</span>` : ''}
+                  ${qtyUnitSuffix ? `<span class="text-[#64748B]">${qtyUnitSuffix}</span>` : ''}
+                </div>
+              </div>
+            </div>
+
+            <div class="flex items-center justify-between sm:justify-end gap-4 pt-3 sm:pt-0 border-t sm:border-t-0 border-[#24303F]">
+              <div class="inline-flex items-center bg-[#101720] border border-[#24303F] rounded-lg">
+                <button onclick="changeCartItemQty(${idx}, -1)" class="px-3 py-1.5 text-xs font-mono text-[#94A3B8] hover:text-white">−</button>
+                <span class="px-3 py-1.5 text-xs font-mono font-bold text-white tabular-nums">${item.qty}</span>
+                <button onclick="changeCartItemQty(${idx}, 1)" class="px-3 py-1.5 text-xs font-mono text-[#94A3B8] hover:text-white">+</button>
+              </div>
+              <div class="text-right min-w-[84px]">
+                ${info.discounted ? `<div class="font-mono text-[10px] text-[#64748B] line-through tabular-nums">${formatZAR(item.qty * info.originalPrice)}</div>` : ''}
+                <div class="font-mono text-xs sm:text-sm font-bold ${info.discounted ? 'text-emerald-400' : 'text-white'} tabular-nums">${formatZAR(item.qty * info.price)}</div>
+              </div>
+              <button onclick="removeCartItem(${idx})" class="text-xs text-[#64748B] hover:text-rose-400 transition-colors" title="Remove">
+                ✕
+              </button>
+            </div>
+          </div>
+        `;
+      }).join('');
+
+      return `
+        <div class="view-animate space-y-8">
+          <div class="flex items-end justify-between gap-4">
+            <div>
+              <div class="font-mono text-[11px] tracking-[0.16em] text-[#64748B] uppercase">
+                DIGITAL VERTEX · CART
+              </div>
+              <h1 class="text-2xl sm:text-3xl font-bold text-white tracking-tight mt-1">
+                Your Cart (${count} ${count === 1 ? 'item' : 'items'})
+              </h1>
+            </div>
+            <button onclick="navigateTo('shop')" class="text-xs font-medium text-[#4DA3FF] hover:text-white transition-colors">
+              + Continue shopping
+            </button>
+          </div>
+
+          ${hasBundleDiscount ? `
+            <div class="bg-emerald-500/10 border border-emerald-500/30 rounded-lg px-4 py-3 text-xs text-emerald-300 flex items-center gap-2">
+              <span>✓</span>
+              <span><strong>Mathematics COHF05D Student Special applied:</strong> Calculators are discounted to <strong>R250.00</strong> each (~30% off).</span>
+            </div>
+          ` : ''}
+
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+            <div class="lg:col-span-8 space-y-3">
+              ${itemsHtml}
+            </div>
+
+            <div class="lg:col-span-4 bg-[#17202B] border border-[#24303F] rounded-lg p-5 space-y-4">
+              <div class="font-mono text-[10px] tracking-[0.16em] text-[#64748B] uppercase">
+                ORDER SUMMARY
+              </div>
+              <div class="space-y-2 text-xs border-b border-[#24303F] pb-4">
+                <div class="flex justify-between text-[#94A3B8]">
+                  <span>Subtotal</span>
+                  <span class="font-mono text-white font-semibold tabular-nums">${formatZAR(subtotal)}</span>
+                </div>
+                <div class="flex justify-between text-[#94A3B8]">
+                  <span>Delivery</span>
+                  <span class="font-mono text-[#64748B]">Confirmed on WhatsApp</span>
+                </div>
+              </div>
+              <div class="flex items-baseline justify-between">
+                <span class="text-sm font-bold text-white">Total</span>
+                <span class="font-mono text-xl font-bold text-white tabular-nums">${formatZAR(subtotal)}</span>
+              </div>
+              <button onclick="navigateTo('checkout')"
+                class="w-full bg-[#4DA3FF] hover:bg-[#3B8CE8] text-[#0B1219] font-semibold text-xs sm:text-sm py-3 px-4 rounded-lg transition-colors">
+                Proceed to checkout
+              </button>
+            </div>
+          </div>
+        </div>
+      `;
+    }
+
+    // =========================================================================
+    // VIEW 5: CHECKOUT
+    // =========================================================================
+    function renderCheckoutView() {
+      if (appState.cart.length === 0) {
+        return renderCartView();
+      }
+      const subtotal = getCartSubtotal();
+
+      return `
+        <div class="view-animate max-w-3xl mx-auto space-y-8">
+          <div>
+            <button onclick="navigateTo('cart')" class="inline-flex items-center gap-2 text-xs font-medium text-[#94A3B8] hover:text-white transition-colors">
+              <span>←</span>
+              <span>Back to cart</span>
+            </button>
+            <h1 class="text-2xl sm:text-3xl font-bold text-white tracking-tight mt-3">Checkout</h1>
+            <p class="text-xs sm:text-sm text-[#94A3B8] mt-1">
+              Enter your details below to place your order and confirm directly with Accolate Phasha on WhatsApp.
+            </p>
+          </div>
+
+          <form onsubmit="submitCheckoutForm(event)" class="grid grid-cols-1 md:grid-cols-12 gap-6 items-start">
+            <div class="md:col-span-7 bg-[#17202B] border border-[#24303F] rounded-lg p-5 sm:p-6 space-y-4">
+              <div class="font-mono text-[10px] tracking-[0.16em] text-[#64748B] uppercase">
+                CUSTOMER &amp; DELIVERY DETAILS
+              </div>
+
+              <div>
+                <label class="block text-xs font-medium text-slate-300 mb-1.5">Full name *</label>
+                <input type="text" name="fullName" required placeholder="e.g. Thabo Mokoena"
+                  class="w-full bg-[#101720] border border-[#24303F] focus:border-[#4DA3FF] rounded-lg px-3.5 py-2.5 text-xs sm:text-sm text-white focus:outline-none" />
+              </div>
+
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <div>
+                  <label class="block text-xs font-medium text-slate-300 mb-1.5">Email address *</label>
+                  <input type="email" name="email" required placeholder="you@example.com"
+                    class="w-full bg-[#101720] border border-[#24303F] focus:border-[#4DA3FF] rounded-lg px-3.5 py-2.5 text-xs sm:text-sm text-white focus:outline-none" />
+                </div>
+                <div>
+                  <label class="block text-xs font-medium text-slate-300 mb-1.5">Phone / WhatsApp *</label>
+                  <input type="tel" name="phone" required placeholder="e.g. 072 123 4567"
+                    class="w-full bg-[#101720] border border-[#24303F] focus:border-[#4DA3FF] rounded-lg px-3.5 py-2.5 text-xs sm:text-sm text-white focus:outline-none" />
+                </div>
+              </div>
+
+              <div>
+                <label class="block text-xs font-medium text-slate-300 mb-1.5">Street address (or "Online Tutoring Only") *</label>
+                <input type="text" name="address" required placeholder="e.g. 124 Lynnwood Road, Hatfield"
+                  class="w-full bg-[#101720] border border-[#24303F] focus:border-[#4DA3FF] rounded-lg px-3.5 py-2.5 text-xs sm:text-sm text-white focus:outline-none" />
+              </div>
+
+              <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
+                <div>
+                  <label class="block text-xs font-medium text-slate-300 mb-1.5">City *</label>
+                  <input type="text" name="city" required placeholder="Pretoria"
+                    class="w-full bg-[#101720] border border-[#24303F] focus:border-[#4DA3FF] rounded-lg px-3.5 py-2.5 text-xs sm:text-sm text-white focus:outline-none" />
+                </div>
+                <div>
+                  <label class="block text-xs font-medium text-slate-300 mb-1.5">Province *</label>
+                  <select name="province" required
+                    class="w-full bg-[#101720] border border-[#24303F] focus:border-[#4DA3FF] rounded-lg px-3 py-2.5 text-xs sm:text-sm text-white focus:outline-none">
+                    ${PROVINCES.map(p => `<option value="${p}">${p}</option>`).join('')}
+                  </select>
+                </div>
+                <div>
+                  <label class="block text-xs font-medium text-slate-300 mb-1.5">Postal code *</label>
+                  <input type="text" name="postalCode" required placeholder="0083"
+                    class="w-full bg-[#101720] border border-[#24303F] focus:border-[#4DA3FF] rounded-lg px-3.5 py-2.5 text-xs sm:text-sm text-white focus:outline-none" />
+                </div>
+              </div>
+
+              <div>
+                <label class="block text-xs font-medium text-slate-300 mb-1.5">Order / Tutoring notes (optional)</label>
+                <textarea name="notes" rows="2" placeholder="Preferred delivery time or tutoring schedule..."
+                  class="w-full bg-[#101720] border border-[#24303F] focus:border-[#4DA3FF] rounded-lg px-3.5 py-2 text-xs sm:text-sm text-white focus:outline-none"></textarea>
+              </div>
+            </div>
+
+            <div class="md:col-span-5 bg-[#17202B] border border-[#24303F] rounded-lg p-5 space-y-4">
+              <div class="font-mono text-[10px] tracking-[0.16em] text-[#64748B] uppercase">
+                ORDER ITEMS
+              </div>
+              <div class="space-y-2.5 divide-y divide-[#24303F]">
+                ${appState.cart.map(item => {
+                  const info = getCatalogItem(item.id || item.colour);
+                  if (!info) return '';
+                  return `
+                    <div class="pt-2 first:pt-0 flex items-start justify-between gap-3 text-xs">
+                      <div>
+                        <div class="text-white font-medium">${info.name} × ${item.qty}</div>
+                        ${item.option ? `<div class="text-[11px] text-[#64748B]">${item.option}</div>` : ''}
+                      </div>
+                      <div class="font-mono text-white font-semibold tabular-nums">${formatZAR(info.price * item.qty)}</div>
+                    </div>
+                  `;
+                }).join('')}
+              </div>
+
+              <div class="pt-3 border-t border-[#24303F] flex items-baseline justify-between">
+                <span class="text-sm font-bold text-white">Total due</span>
+                <span class="font-mono text-xl font-bold text-white tabular-nums">${formatZAR(subtotal)}</span>
+              </div>
+
+              <button id="place-order-btn" type="submit"
+                class="w-full bg-[#4DA3FF] hover:bg-[#3B8CE8] text-[#0B1219] font-semibold text-xs sm:text-sm py-3 px-4 rounded-lg transition-colors">
+                Place order
+              </button>
+            </div>
+          </form>
+        </div>
+      `;
+    }
+
+    // =========================================================================
+    // VIEW 6: ORDER CONFIRMATION + WHATSAPP MESSAGE
+    // =========================================================================
+    function buildWhatsAppOrderUrl(order) {
+      const lines = [
+        `Hi ${WHATSAPP_CONFIG.recipientName}, I would like to confirm my Digital Vertex order:`,
+        ``,
+        `*Order Ref:* ${order.ref}`,
+        `*Name:* ${order.fullName}`,
+        `*Phone:* ${order.phone}`,
+        `*Email:* ${order.email}`,
+        `*Address:* ${order.address}, ${order.city}, ${order.province}, ${order.postalCode}`,
+        ``,
+        `*Items:*`,
+        ...order.items.map(i => `• ${i.name}${i.option ? ' (' + i.option + ')' : ''} x${i.qty} — ${formatZAR(i.lineTotal)}`),
+        ``,
+        `*Total:* ${formatZAR(order.subtotal)}`
+      ];
+      if (order.notes) {
+        lines.push(`*Notes:* ${order.notes}`);
+      }
+      return `${WHATSAPP_CONFIG.displayUrl}?text=${encodeURIComponent(lines.join('\n'))}`;
+    }
+
+    function renderConfirmationView() {
+      const order = appState.lastOrder;
+      if (!order) {
+        return renderShopView();
+      }
+      const waUrl = buildWhatsAppOrderUrl(order);
+
+      return `
+        <div class="view-animate max-w-2xl mx-auto space-y-6">
+          <div class="bg-[#17202B] border border-[#24303F] rounded-lg p-6 sm:p-8 space-y-6">
+            <div class="space-y-2">
+              <div class="inline-flex items-center gap-2 font-mono text-[11px] tracking-[0.16em] text-emerald-400 uppercase">
+                <span>✓ ORDER RECEIVED</span>
+                <span>·</span>
+                <span>REF ${order.ref}</span>
+              </div>
+              <h1 class="text-2xl sm:text-3xl font-bold text-white tracking-tight">
+                Thank you, ${order.fullName}
+              </h1>
+              <p class="text-xs sm:text-sm text-[#94A3B8]">
+                Your order summary has been generated below. Complete the final step on WhatsApp to confirm payment and scheduling/delivery.
+              </p>
+            </div>
+
+            <!-- Mandatory WhatsApp Confirmation Prompt -->
+            <div class="bg-emerald-500/10 border border-emerald-500/40 rounded-lg p-5 space-y-3">
+              <div class="font-mono text-[10px] tracking-[0.16em] text-emerald-400 uppercase font-bold">
+                FINAL STEP · CONFIRM VIA WHATSAPP
+              </div>
+              <p class="text-sm text-white font-medium leading-relaxed">
+                Message <span class="font-bold">Accolate Phasha</span> on WhatsApp.
+                <a href="${waUrl}" target="_blank" rel="noopener noreferrer" class="text-emerald-400 underline break-all hover:text-emerald-300">
+                  https://wa.me/27662646990
+                </a>
+                to confirm your order
+              </p>
+              <div class="pt-1">
+                <a href="${waUrl}" target="_blank" rel="noopener noreferrer"
+                  class="inline-flex items-center justify-center gap-2 w-full sm:w-auto bg-emerald-500 hover:bg-emerald-400 text-[#07150E] font-bold text-xs sm:text-sm px-5 py-3 rounded-lg transition-colors shadow">
+                  <span>Message Accolate Phasha on WhatsApp</span>
+                  <span>↗</span>
+                </a>
+              </div>
+            </div>
+
+            ${order.emailSent ? `
+              <div class="bg-[#101720] border border-emerald-500/30 rounded-lg px-4 py-2.5 text-xs text-emerald-300">
+                ✓ A confirmation email was also dispatched to <strong>${order.email}</strong>.
+              </div>
+            ` : ''}
+
+            <!-- Order Summary Breakdown -->
+            <div class="bg-[#101720] border border-[#24303F] rounded-lg p-4 space-y-3">
+              <div class="font-mono text-[10px] tracking-[0.16em] text-[#64748B] uppercase">
+                ORDER DETAILS · ${order.ref}
+              </div>
+              <div class="divide-y divide-[#24303F]">
+                ${order.items.map(i => `
+                  <div class="py-2 flex items-center justify-between gap-3 text-xs">
+                    <div>
+                      <span class="text-white font-medium">${i.name}</span>
+                      ${i.option ? `<span class="text-[#64748B]"> (${i.option})</span>` : ''}
+                      <span class="text-[#94A3B8]"> × ${i.qty}</span>
+                    </div>
+                    <span class="font-mono text-white font-semibold tabular-nums">${formatZAR(i.lineTotal)}</span>
+                  </div>
+                `).join('')}
+              </div>
+              <div class="pt-2 border-t border-[#24303F] flex justify-between items-baseline">
+                <span class="text-xs font-bold text-white">Total</span>
+                <span class="font-mono text-lg font-bold text-white tabular-nums">${formatZAR(order.subtotal)}</span>
+              </div>
+            </div>
+
+            <div class="pt-2">
+              <button onclick="navigateTo('shop')"
+                class="bg-[#101720] hover:bg-[#1D2836] border border-[#24303F] text-xs font-semibold text-white px-4 py-2.5 rounded-lg transition-colors">
+                ← Return to shop
+              </button>
+            </div>
+          </div>
+        </div>
+      `;
+    }
+
+    // =========================================================================
+    // VIEW 7: DELIVERY
+    // =========================================================================
+    function renderDeliveryView() {
+      return `
+        <div class="view-animate max-w-3xl mx-auto space-y-8">
+          <div class="space-y-2">
+            <div class="font-mono text-[11px] tracking-[0.16em] text-[#64748B] uppercase">
+              DIGITAL VERTEX · DELIVERY &amp; SCHEDULING
+            </div>
+            <h1 class="text-2xl sm:text-3xl font-bold text-white tracking-tight">
+              Nationwide Courier &amp; Tutoring Onboarding
+            </h1>
+            <p class="text-sm text-[#94A3B8] leading-relaxed">
+              Fast, trackable delivery across South Africa for calculators, plus immediate WhatsApp scheduling for tutoring and PAT phases.
+            </p>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+            <div class="bg-[#17202B] border border-[#24303F] rounded-lg p-5 space-y-2">
+              <div class="font-mono text-[10px] tracking-[0.15em] text-[#4DA3FF] uppercase">PRETORIA &amp; GAUTENG</div>
+              <h3 class="text-base font-bold text-white">1 – 2 Business Days</h3>
+              <p class="text-xs text-[#94A3B8] leading-relaxed">
+                Same-day or next-day campus/doorstep drop-off options around Pretoria, Hatfield, and Centurion confirmed via WhatsApp.
+              </p>
+            </div>
+            <div class="bg-[#17202B] border border-[#24303F] rounded-lg p-5 space-y-2">
+              <div class="font-mono text-[10px] tracking-[0.15em] text-[#4DA3FF] uppercase">NATIONWIDE SOUTH AFRICA</div>
+              <h3 class="text-base font-bold text-white">2 – 4 Business Days</h3>
+              <p class="text-xs text-[#94A3B8] leading-relaxed">
+                Door-to-door courier or Pudo locker delivery to all 9 provinces with tracking details sent straight to your WhatsApp.
+              </p>
+            </div>
+          </div>
+        </div>
+      `;
+    }
+
+    // =========================================================================
+    // VIEW 8: CONTACT
+    // =========================================================================
+    function renderContactView() {
+      return `
+        <div class="view-animate max-w-2xl mx-auto space-y-8">
+          <div class="space-y-2">
+            <div class="font-mono text-[11px] tracking-[0.16em] text-[#64748B] uppercase">
+              DIGITAL VERTEX · CONTACT
+            </div>
+            <h1 class="text-2xl sm:text-3xl font-bold text-white tracking-tight">
+              Get in Touch
+            </h1>
+            <p class="text-sm text-[#94A3B8]">
+              Questions about bulk student orders, COHF05D Mathematics tutoring, Business Studies, or PAT phases? Reach out directly.
+            </p>
+          </div>
+
+          <div class="bg-[#17202B] border border-[#24303F] rounded-lg p-5 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+            <div>
+              <div class="font-mono text-[10px] tracking-[0.15em] text-emerald-400 uppercase">DIRECT WHATSAPP</div>
+              <div class="text-sm font-bold text-white mt-0.5">Accolate Phasha · +27 66 264 6990</div>
+            </div>
+            <a href="${WHATSAPP_CONFIG.displayUrl}" target="_blank" rel="noopener noreferrer"
+              class="bg-emerald-500 hover:bg-emerald-400 text-[#07150E] font-bold text-xs px-4 py-2.5 rounded-lg transition-colors text-center">
+              Chat on WhatsApp ↗
+            </a>
+          </div>
+
+          <form onsubmit="submitContactForm(event)" class="bg-[#17202B] border border-[#24303F] rounded-lg p-5 sm:p-6 space-y-4">
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              <div>
+                <label class="block text-xs font-medium text-slate-300 mb-1.5">Your name *</label>
+                <input type="text" required placeholder="Your name"
+                  class="w-full bg-[#101720] border border-[#24303F] focus:border-[#4DA3FF] rounded-lg px-3.5 py-2.5 text-xs sm:text-sm text-white focus:outline-none" />
+              </div>
+              <div>
+                <label class="block text-xs font-medium text-slate-300 mb-1.5">Email or WhatsApp *</label>
+                <input type="text" required placeholder="you@example.com / 072..."
+                  class="w-full bg-[#101720] border border-[#24303F] focus:border-[#4DA3FF] rounded-lg px-3.5 py-2.5 text-xs sm:text-sm text-white focus:outline-none" />
+              </div>
+            </div>
+            <div>
+              <label class="block text-xs font-medium text-slate-300 mb-1.5">Message *</label>
+              <textarea rows="4" required placeholder="How can we help?"
+                class="w-full bg-[#101720] border border-[#24303F] focus:border-[#4DA3FF] rounded-lg px-3.5 py-2.5 text-xs sm:text-sm text-white focus:outline-none"></textarea>
+            </div>
+            <button type="submit"
+              class="bg-[#4DA3FF] hover:bg-[#3B8CE8] text-[#0B1219] font-semibold text-xs sm:text-sm px-5 py-2.5 rounded-lg transition-colors">
+              Send message
+            </button>
+          </form>
+        </div>
+      `;
+    }
+
+    // =========================================================================
+    // MAIN VIEW ROUTER
+    // =========================================================================
+    function renderCurrentView() {
+      const container = document.getElementById('view-container');
+      if (!container) return;
+
+      switch (appState.view) {
+        case 'product':
+          container.innerHTML = renderProductDetailView();
+          break;
+        case 'tutoring':
+          container.innerHTML = renderTutoringView();
+          break;
+        case 'cart':
+          container.innerHTML = renderCartView();
+          break;
+        case 'checkout':
+          container.innerHTML = renderCheckoutView();
+          break;
+        case 'confirmation':
+          container.innerHTML = renderConfirmationView();
+          break;
+        case 'delivery':
+          container.innerHTML = renderDeliveryView();
+          break;
+        case 'contact':
+          container.innerHTML = renderContactView();
+          break;
+        case 'shop':
+        default:
+          container.innerHTML = renderShopView();
+          break;
+      }
+    }
+
+    // =========================================================================
+    // INTERACTION HANDLERS
+    // =========================================================================
+    function switchDetailColour(colourId) {
+      if (!PRODUCTS[colourId]) return;
+      appState.activeColour = colourId;
+      appState.activeImageIdx = 0;
+      renderCurrentView();
+    }
+
+    function updateDetailQty(delta) {
+      appState.detailQty = Math.max(1, appState.detailQty + delta);
+      renderCurrentView();
+    }
+
+    function handleDetailAddToCart() {
+      const prod = PRODUCTS[appState.activeColour];
+      if (!prod) return;
+      addItemToCart(prod.id, appState.detailQty);
+      showToast(`${prod.name} (${appState.detailQty}) added to cart`);
+    }
+
+    function handleBuyNow() {
+      const prod = PRODUCTS[appState.activeColour];
+      if (!prod) return;
+      addItemToCart(prod.id, appState.detailQty);
+      navigateTo('checkout');
+    }
+
+    function updateServiceSelection(serviceId, value) {
+      appState.serviceSelections[serviceId] = value;
+    }
+
+    function handleAddServiceToCart(serviceId) {
+      const svc = TUTORING_SERVICES[serviceId];
+      if (!svc) return;
+      const opt = appState.serviceSelections[serviceId] || svc.options[0];
+      addItemToCart(svc.id, 1, opt);
+      const isMathTutoring = serviceId === 'math-cohf05d';
+      showToast(
+        isMathTutoring
+          ? `${svc.name} added! R250 calculator special (~30% off) unlocked`
+          : `${svc.name} (${opt}) added to cart`
+      );
+    }
+
+    function changeCartItemQty(index, delta) {
+      const item = appState.cart[index];
+      if (!item) return;
+      item.qty += delta;
+      if (item.qty <= 0) {
+        appState.cart.splice(index, 1);
+      }
+      updateHeaderCart();
+      renderCurrentView();
+    }
+
+    function removeCartItem(index) {
+      appState.cart.splice(index, 1);
+      updateHeaderCart();
+      renderCurrentView();
+    }
+
+    async function submitCheckoutForm(e) {
+      e.preventDefault();
+      const form = e.target;
+      const formData = new FormData(form);
+      const btn = document.getElementById('place-order-btn');
+      if (btn) {
+        btn.disabled = true;
+        btn.textContent = 'Processing order...';
+      }
+
+      const orderItems = appState.cart.map(item => {
+        const info = getCatalogItem(item.id || item.colour);
+        return {
+          name: info ? info.name : item.id,
+          option: item.option || '',
+          qty: item.qty,
+          unitPrice: info ? info.price : 0,
+          lineTotal: info ? info.price * item.qty : 0
+        };
+      });
+
+      const subtotal = getCartSubtotal();
+      const orderRef = 'DV-' + Math.floor(100000 + Math.random() * 900000);
+
+      const orderRecord = {
+        ref: orderRef,
+        fullName: formData.get('fullName'),
+        email: formData.get('email'),
+        phone: formData.get('phone'),
+        address: formData.get('address'),
+        city: formData.get('city'),
+        province: formData.get('province'),
+        postalCode: formData.get('postalCode'),
+        notes: formData.get('notes') || '',
+        items: orderItems,
+        subtotal,
+        emailSent: false
+      };
+
+      // Attempt EmailJS dispatch if keys are configured
+      try {
+        const isConfigured =
+          window.emailjs &&
+          EMAILJS_CONFIG.publicKey !== 'YOUR_PUBLIC_KEY' &&
+          EMAILJS_CONFIG.serviceId !== 'YOUR_SERVICE_ID' &&
+          EMAILJS_CONFIG.orderTemplateId !== 'YOUR_TEMPLATE_ID';
+
+        if (isConfigured) {
+          const itemsSummary = orderItems
+            .map(i => `${i.name}${i.option ? ' (' + i.option + ')' : ''} x${i.qty} = ${formatZAR(i.lineTotal)}`)
+            .join('\n');
+
+          await emailjs.send(EMAILJS_CONFIG.serviceId, EMAILJS_CONFIG.orderTemplateId, {
+            to_email: orderRecord.email,
+            bcc_email: EMAILJS_CONFIG.storeEmail,
+            order_ref: orderRecord.ref,
+            full_name: orderRecord.fullName,
+            phone: orderRecord.phone,
+            address: `${orderRecord.address}, ${orderRecord.city}, ${orderRecord.province}, ${orderRecord.postalCode}`,
+            notes: orderRecord.notes,
+            items_summary: itemsSummary,
+            subtotal: formatZAR(orderRecord.subtotal)
+          });
+          orderRecord.emailSent = true;
+        }
+      } catch (err) {
+        console.warn('EmailJS send skipped or failed:', err);
+      }
+
+      appState.lastOrder = orderRecord;
+      appState.cart = [];
+      updateHeaderCart();
+      navigateTo('confirmation');
+    }
+
+    function submitContactForm(e) {
+      e.preventDefault();
+      e.target.reset();
+      showToast('Message sent! We will respond shortly.');
+    }
+
+    // Initial boot
+    window.addEventListener('DOMContentLoaded', () => {
+      renderCurrentView();
+      updateHeaderCart();
+    });
+  </script>
+</body>
+</html>
